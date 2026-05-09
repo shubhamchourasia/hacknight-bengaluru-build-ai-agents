@@ -203,6 +203,20 @@ cython_debug/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 
+# Local generated/project data
+data/
+labour_data.json
+
+# macOS/system files
+.DS_Store
+
+# JavaScript dependencies/build output
+node_modules/
+.next/
+
+# Local demo virtual environment path
+path/
+
 # Ruff stuff:
 .ruff_cache/
 

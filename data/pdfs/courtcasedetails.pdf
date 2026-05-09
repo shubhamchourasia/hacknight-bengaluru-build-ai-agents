@@ -1,0 +1,3221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Labour Department - Index</title>
+
+    <!-- CSS and Fonts -->
+    <link rel="stylesheet" href="https://labour.karnataka.gov.in/assets/front/rti_datatables/dataTables.jqueryui.min.css">
+    <link rel="stylesheet" href="https://labour.karnataka.gov.in/assets/front/css/font-awesome.min.css">
+	   
+    <link rel="stylesheet" href="https://labour.karnataka.gov.in/assets/front/itbt/bootstrap.css">
+	   <link rel="stylesheet" href="https://labour.karnataka.gov.in/assets/front/itbt/enfont.css">
+    <link rel="stylesheet" href="https://labour.karnataka.gov.in/assets/front/itbt/owl_custom.css">
+<link rel="stylesheet" href="https://labour.karnataka.gov.in/assets/front/itbt/style.css?1778315096=">
+<link rel="stylesheet" href="https://labour.karnataka.gov.in/assets/front/itbt/responsive.css?1778315096=">
+
+    <link rel="stylesheet" href="https://labour.karnataka.gov.in/assets/front/itbt/navbar.css">
+   
+  <link rel="stylesheet" type="text/css" href="https://labour.karnataka.gov.in/assets/front/owl/owl.carousel.min.css">
+    <link href="assets/font-awesome.min.css" rel="stylesheet" />
+      <link rel="stylesheet" type="text/css" href="https://labour.karnataka.gov.in/assets/front/tabswipe/css/swipe.css">
+  <link rel="stylesheet" type="text/css" href="https://labour.karnataka.gov.in/assets/front/tabswipe/css/swipe_bundle.css">
+  <link rel="stylesheet" type="text/css" href="https://labour.karnataka.gov.in/assets/front/tabswipe/css/tabswipe_style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" href="" type="image/png" sizes="42x42" />
+<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css">
+    <!-- Custom CSS -->
+<style>
+    .owl-policy-res-down .owl-stage {
+    position: relative;
+    -ms-touch-action: pan-Y;
+    display: flex;
+}        :root {
+            --primary2-color: #2fbbad;
+            --secondary2-color: #82589f;
+
+              --primary-color: linear-gradient(90deg, var(--primary2-color) 9%, var(--secondary2-color) 120%);
+        }
+    
+  
+</style>
+
+    <!-- Scripts -->
+    <script type="text/javascript" src="https://labour.karnataka.gov.in/assets/front/rti_datatables/jquery-1.12.3.min.js"></script>
+    <script type="text/javascript" src="https://labour.karnataka.gov.in/assets/front/js/jquery_min.js"></script>
+    <script type="text/javascript" src="https://labour.karnataka.gov.in/assets/front/itbt/bootstrap.bundle.js"></script>
+    <script type="text/javascript" src="https://labour.karnataka.gov.in/assets/front/js/custom.js"></script>
+
+    <!-- Base URL and Language Variables -->
+    <script type="text/javascript">
+        var base_url = "https://labour.karnataka.gov.in/";
+        var lang_name = "en";
+    </script>
+
+</head>
+
+<body class="dark-mode-area">
+
+    <div class="top-header">
+        <div class="topHeaderInner">
+
+            <div class="topHeadingLinks">
+
+                <a href="https://labour.karnataka.gov.in/back/index" target="blank" class="login-btn">
+                    <div class="topHeadingLinkSingle">
+                        <div class="topHeadingLinkIcon">
+                            <img src="https://labour.karnataka.gov.in/assets/front/itbt/images/header-profile.png" class="topHeadingLinkIco" alt="login">
+                        </div>
+                        <div class="topHeadingLinkLable">
+                            <p class="topHeadingLinkLableTxt">login</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://labour.karnataka.gov.in/kn" class="no-dec login-button">
+                    <div class="topHeadingLinkSingle">
+                  
+                        <div class="topHeadingLinkLable">
+                            <p class="topHeadingLinkLableTxt"> ಕನ್ನಡ </p>
+                        </div>
+                    </div>
+                </a>
+
+                    <a  data-bs-toggle="modal" data-bs-target="#screen_reader_en" ><div class="topHeadingLinkSingle visually-challenged">
+                    <div class="topHeadingLinkIcon">
+                        <img src="https://labour.karnataka.gov.in/assets/front/itbt/images/visually-challenged.png" class="topHeadingLinkIco" alt="visually challenged">
+                    </div>
+                    <div class="topHeadingLinkLable">
+                        <p class="topHeadingLinkLableTxt">visually challenged</p>
+                    </div>
+                </div></a>
+
+            </div>
+
+
+            <div class="subHeaderActions">
+                <div class="subHeaderSwitchTheme">
+             
+<input type="checkbox" id="toggle">
+<label for="toggle">
+    <i class="fa-solid fa-sun sun"></i>
+    <i class="fa-solid fa-moon moon"></i>
+</label>
+<div class="background"></div>
+                </div>
+                  <div class="subHeaderFontSize">
+        <div class="subHeaderFontSizeAction rightBorder" id="fontDecrease">
+            <i class="fa fa-minus subHeaderFontSizeActionIco"></i>
+        </div>
+        <div class="subHeaderFontSizeLable">
+            <p class="subHeaderFontSizeLableTxt">a</p>
+        </div>
+        <div class="subHeaderFontSizeAction leftBorder" id="fontIncrease">
+            <i class="fa fa-plus subHeaderFontSizeActionIco"></i>
+        </div>
+        <div class="subHeaderFontSizeAction" id="fontReset">
+            <i class="fa fa-refresh subHeaderFontSizeActionIco"></i>
+        </div>
+    </div>
+            </div>
+
+        </div>
+    </div>
+
+  
+    <section class="header">
+       <div class="row dflex1 cmap_container ">
+		
+		  <div class="col-md-3 col-6 col-lg-3 flex-left leftHeadSe order1">
+ <img src="https://planning.karnataka.gov.in/frontend/opt1/images/cm_logo/chief_minister_of_karrnataka_en.png?1778315096" alt="ಕಾರ್ಮಿಕ ಇಲಾಖೆ " class="cm_karnataka_photo">
+  </div>
+  
+<div class="col-md-6 col-12 col-lg-6 flex-mid dflex midHeadSec">
+  <div class="dflex web_logo_set ">
+      <img src="https://labour.karnataka.gov.in/uploads/dept_logo1738580491.png" class="headerLogoImg" alt="Labour Department">
+      <div class="dept_text_contaoiners">
+        <p class="web_name">Labour Department</p>
+        <p class="web_subtitle">Government of Karnataka </p>
+			    <p class="web_subtitle">ಸಚಿವಾಲಯ</p>
+      </div>
+          <!-- <img src="<?php// echo base_url("uploads/".$dept_setting->dept_photo); ?>" class="dept_center_logo"> -->
+    </div>
+	  
+</div>
+
+
+                          
+
+
+<div class="col-md-3 col-6 col-lg-3 flex-right rightHeadSec order3">
+
+       <!-- <img src="" class="headerLogoImg hli" > -->
+      
+  </div>
+
+         
+        </div>
+    </section>
+
+    <nav class="navbar navbar-expand-lg shadow navbar-sec">
+        <div class="container">
+            <button class="navbar-toggler collapsed"  onclick="openNav()">
+                     <span style="font-size:30px;cursor:pointer" onclick="openNav()" class="opennav"><i class="fa fa-bars"></i></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbar-content">
+                <ul class='navbar-nav mr-auto mb-2 mb-lg-0 menu deskmenu'><li class='nav-item level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/en'><i class='fa fa-home fs-35'></i></a></li><li class='nav-item dropdown  level_0'><a class='nav-link dropdown-toggle' href='#.' role='button' data-bs-toggle='dropdown' data-bs-auto-close='outside'><i class=''></i> RTI ACT m</a><ul class='dropdown-menu shadow sub-mnu sub-mnu-0'><li class='nav-item  level_1'><a class='nav-link' href=' https://labour.karnataka.gov.in/storage/pdf-files/Labour Department - Desk Officer-03/ಮಾಹಿತಿ ಹಕ್ಕು ಅಧಿನಿಯಮ 2005ರ ಪ್ರ ಕರಣ 26.docx '><i class=''></i> RTI ACT 26(3) B</a></li><li class='nav-item  level_1'><a class='nav-link' href=' http://labour.karnataka.gov.in/storage/pdf-files/2018-19/4(1)(B).pdf '><i class=''></i> RTI ACT 4(1)(B)</a></li><li class='nav-item  level_1'><a class='nav-link' href='https://labour.karnataka.gov.in/10/rti-act-4-1/en'><i class=''></i> RTI ACT 4 1</a></li><li class='nav-item  level_1'><a class='nav-link' href='https://labour.karnataka.gov.in/10/rti-act-4%281%29%28a%29/en'><i class=''></i> RTI ACT 4(1)(A)</a></li><li class='nav-item  level_1'><a class='nav-link' href='https://labour.karnataka.gov.in/storage/pdf-files/2018-19/rti_act.pdf'><i class=''></i> RTI ACT</a></li><li class='nav-item  level_1'><a class='nav-link' href='https://rtionline.karnataka.gov.in/index.php?lan=E'><i class=''></i> Online R T I</a></li><li class='nav-item  level_1'><a class='nav-link' href='https://labour.karnataka.gov.in/uploads/media_to_upload1745493303.pdf'><i class=''></i> RTI Act 4(1)B 2025</a></li></ul></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/1/home/en'><i class=''></i> Home</a></li><li class='nav-item dropdown  level_0'><a class='nav-link dropdown-toggle' href='https://labour.karnataka.gov.in/11/quick-links/en' role='button' data-bs-toggle='dropdown' data-bs-auto-close='outside'><i class=''></i> Quick Links</a><ul class='dropdown-menu shadow sub-mnu sub-mnu-0'><li class='nav-item  level_0'><a class='nav-link' href='https://esamiksha.gov.in/Login.aspx'><i class=''></i> eSamiksha</a></li><li class='nav-item  level_0'><a class='nav-link' href='http://kpsc.kar.nic.in/'><i class=''></i> Karnataka Public Service Commission</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://finance.karnataka.gov.in'><i class=''></i> Finance Department</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.gov.in/'><i class=''></i> Ministry of Labour and Employment</a></li></ul></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/22/covid---19/en'><i class=''></i> COVID - 19</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://dasoha2020.com/content/complaints.html'><i class=''></i> Covid-19 Labour Complaint Registration</a></li><li class='nav-item dropdown  level_0'><a class='nav-link dropdown-toggle' href='https://labour.karnataka.gov.in/3/contact/en' role='button' data-bs-toggle='dropdown' data-bs-auto-close='outside'><i class=''></i> Contact</a><ul class='dropdown-menu shadow sub-mnu sub-mnu-0'><li class='nav-item  level_1'><a class='nav-link' href='https://labour.karnataka.gov.in/8/department%E2%80%99s-secretariat/en'><i class=''></i> Department’s Secretariat</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/9/department-head-office/en'><i class=''></i> Department Head Office</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/18/24x7-helpline/en'><i class=''></i> 24x7 Helpline</a></li></ul></li></ul> 
+                <span style="font-size:30px;cursor:pointer" onclick="openNav()" class="opennav"><i class="fa fa-bars"></i></span>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+
+
+<style>
+
+.opennav .fa-bars{background: #0000004d;
+    padding: 11px 12px;
+    vertical-align: sub;
+    float: right;
+    text-align: right;
+    position: absolute;
+    right: 8px;
+    top: 11px;
+    border-radius: 100px;
+    font-size: 20px;
+    height: 40px;}
+.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 999;
+  top: 0;
+  left: 0;
+  background-color: #001937;
+  overflow-x: hidden;
+  transition: 0.2s;
+  padding-top: 50px;
+}
+
+.sidenav a {
+  padding: 8px 8px 8px 3px;
+  text-decoration: none;
+  font-size: 16px;
+  color: #818181;
+  display: block;
+  transition: 0.2s !important;
+}
+
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 36px;
+    line-height: 1;
+    padding: 12px 14px 1px 14px;
+    /* margin-left: 50px; */
+    background: #0ad2d87a;
+    /* border-radius: 50px; */
+    text-align: center;
+    /* margin: auto; */
+    display: table;
+    /* width: 20px; */
+    /* height: 22px; */
+    color: aliceblue;
+}
+
+#main {
+  transition: margin-left .2s;
+
+}
+ .opennav{
+    font-size: 30px;
+    cursor: pointer;
+
+    display: flex ;
+   }
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 99;
+  display: none;
+}
+
+@media screen and (max-height: 450px) {
+  .sidenav {padding-top: 15px;}
+    .sidenav a {
+        font-size: 16px !important;
+        line-height: initial !important;
+    }
+  
+}
+</style>
+
+
+<div id="vardha" class="sidenav">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+  <div id="accordian" class="scms-acc">
+      <ul class='navbar-nav mr-auto mb-2 mb-lg-0 menu extramenudesk'><li class='nav-item level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/en'><i class='fa fa-home fs-35'></i></a></li><li class='nav-item dropdown  level_0'><a class='nav-link dropdown-toggle' href='#.' role='button' data-bs-toggle='dropdown' data-bs-auto-close='outside'><i class=''></i> RTI ACT m</a><ul class='dropdown-menu shadow sub-mnu sub-mnu-0'><li class='nav-item  level_1'><a class='nav-link' href=' https://labour.karnataka.gov.in/storage/pdf-files/Labour Department - Desk Officer-03/ಮಾಹಿತಿ ಹಕ್ಕು ಅಧಿನಿಯಮ 2005ರ ಪ್ರ ಕರಣ 26.docx '><i class=''></i> RTI ACT 26(3) B</a></li><li class='nav-item  level_1'><a class='nav-link' href=' http://labour.karnataka.gov.in/storage/pdf-files/2018-19/4(1)(B).pdf '><i class=''></i> RTI ACT 4(1)(B)</a></li><li class='nav-item  level_1'><a class='nav-link' href='https://labour.karnataka.gov.in/10/rti-act-4-1/en'><i class=''></i> RTI ACT 4 1</a></li><li class='nav-item  level_1'><a class='nav-link' href='https://labour.karnataka.gov.in/10/rti-act-4%281%29%28a%29/en'><i class=''></i> RTI ACT 4(1)(A)</a></li><li class='nav-item  level_1'><a class='nav-link' href='https://labour.karnataka.gov.in/storage/pdf-files/2018-19/rti_act.pdf'><i class=''></i> RTI ACT</a></li><li class='nav-item  level_1'><a class='nav-link' href='https://rtionline.karnataka.gov.in/index.php?lan=E'><i class=''></i> Online R T I</a></li><li class='nav-item  level_1'><a class='nav-link' href='https://labour.karnataka.gov.in/uploads/media_to_upload1745493303.pdf'><i class=''></i> RTI Act 4(1)B 2025</a></li></ul></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/1/home/en'><i class=''></i> Home</a></li><li class='nav-item dropdown  level_0'><a class='nav-link dropdown-toggle' href='https://labour.karnataka.gov.in/11/quick-links/en' role='button' data-bs-toggle='dropdown' data-bs-auto-close='outside'><i class=''></i> Quick Links</a><ul class='dropdown-menu shadow sub-mnu sub-mnu-0'><li class='nav-item  level_0'><a class='nav-link' href='https://esamiksha.gov.in/Login.aspx'><i class=''></i> eSamiksha</a></li><li class='nav-item  level_0'><a class='nav-link' href='http://kpsc.kar.nic.in/'><i class=''></i> Karnataka Public Service Commission</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://finance.karnataka.gov.in'><i class=''></i> Finance Department</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.gov.in/'><i class=''></i> Ministry of Labour and Employment</a></li></ul></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/22/covid---19/en'><i class=''></i> COVID - 19</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://dasoha2020.com/content/complaints.html'><i class=''></i> Covid-19 Labour Complaint Registration</a></li><li class='nav-item dropdown  level_0'><a class='nav-link dropdown-toggle' href='https://labour.karnataka.gov.in/3/contact/en' role='button' data-bs-toggle='dropdown' data-bs-auto-close='outside'><i class=''></i> Contact</a><ul class='dropdown-menu shadow sub-mnu sub-mnu-0'><li class='nav-item  level_1'><a class='nav-link' href='https://labour.karnataka.gov.in/8/department%E2%80%99s-secretariat/en'><i class=''></i> Department’s Secretariat</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/9/department-head-office/en'><i class=''></i> Department Head Office</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/18/24x7-helpline/en'><i class=''></i> 24x7 Helpline</a></li></ul></li></ul> 
+    </div>
+</div>
+
+<div class="overlay" id="overlay" onclick="closeNav()"></div>
+
+<script type="text/javascript">
+$('a[data-bs-toggle="dropdown"]').removeAttr('href');
+function openNav() {
+  document.getElementById("vardha").style.width = "250px";
+
+}
+
+function closeNav() {
+  document.getElementById("vardha").style.width = "0";
+
+}
+ 
+</script>
+
+
+<div class="feedback-btn">
+  <a href="https://labour.karnataka.gov.in/feedback/en">
+    <i class="fa fa-comments" aria-hidden="true"></i>
+    <span>Feedback</span>
+  </a>
+</div>
+
+
+
+    <script>
+    // Function to set theme colors
+    function setTheme(color1, color2) {
+        // Set the CSS variables for --primary-color and --secondary-color
+        document.documentElement.style.setProperty('--primary-color', color1);
+        document.documentElement.style.setProperty('--secondary-color', color2);
+
+        // Save the selected colors in cookies
+        document.cookie = "theme1=" + color1 + "; path=/; max-age=15"; // 30 days expiry
+        document.cookie = "theme2=" + color2 + "; path=/; max-age=15"; 
+    }
+
+    // Function to get the value of a cookie
+    function getCookie(name) {
+        let cookies = document.cookie.split(';');
+        for (let i = 0; i < cookies.length; i++) {
+            let cookie = cookies[i].trim();
+            if (cookie.startsWith(name + '=')) {
+                return cookie.substring(name.length + 1);
+            }
+        }
+        return null;
+    }
+
+    // Apply the theme colors on page load
+    document.addEventListener('DOMContentLoaded', () => {
+        const theme1 = getCookie('theme1');
+        const theme2 = getCookie('theme2');
+        if (theme1 && theme2) {
+            document.documentElement.style.setProperty('--primary-color', theme1);
+            document.documentElement.style.setProperty('--secondary-color', theme2);
+        }
+    });
+</script><div style="display:none;"><!------------------------------------------------------  Sticky Button ------------------------------------------------------->
+<div class="icon-bar"  style="display: none;">
+   <p class="icon-bar_p"> <a  href="https://labour.karnataka.gov.in/events" class="icon-bar_a">Events</a> </p> 
+</div>
+
+<div class="row">
+<div class="col-md-8 no-pad homeslide"> 
+
+ <div id="myCarousel" class="carousel slide carousel-fade" data-ride="carousel" data-interval="4500">
+   <ol class="carousel-indicators">
+      <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+      <li data-target="#myCarousel" data-slide-to="1" class=""></li>
+      <li data-target="#myCarousel" data-slide-to="2" class=""></li>
+    
+  </ol>  
+
+
+
+
+
+    <div class="carousel-inner">
+            <div class="item carousel-item active">
+        <img src="https://labour.karnataka.gov.in/uploads/storage/slids/1562661450.jpg"/>
+		    </div> 
+    <div class="item carousel-item ">
+        <img src="https://labour.karnataka.gov.in/uploads/storage/slids/1562660166.jpg"/>
+		    </div> 
+    <div class="item carousel-item ">
+        <img src="https://labour.karnataka.gov.in/uploads/storage/slids/1546409408.jpg"/>
+		    </div> 
+  
+  
+
+ </div>
+  
+    <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+      <span class="glyphicon glyphicon-chevron-left"></span>
+      <span class="sr-only">Previous</span>
+    </a>
+    <a class="right carousel-control" href="#myCarousel" data-slide="next">
+      <span class="glyphicon glyphicon-chevron-right"></span>
+      <span class="sr-only">Next</span>
+    </a>
+</div>
+</div>
+<div class="col-md-4 no-pad"> 
+
+</div>
+</div>
+
+
+
+
+
+  </div>
+
+
+
+
+<style>
+/* Hide the buttons by default */
+.carousel-control-prev,
+.carousel-control-next {
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+#playPauseButton{position: absolute;
+    right: 8px;
+    bottom: 4px;
+    background: #00000087;
+    color: #fff;
+    line-height: 0;
+    width: 35px;
+    height: 35px;}
+/* Show buttons on hover */
+.slider:hover .carousel-control-prev,
+.slider:hover .carousel-control-next {
+    opacity: 1;
+}
+
+/* Animate buttons from the sides on hover */
+.slider:hover .carousel-control-prev {
+    transform: translate(-20px, -50%);
+}
+.carousel-item {
+    transition: transform 0.6s ease-in-out !important;
+}
+
+.slider:hover .carousel-control-next {
+    transform: translate(20px, -50%);
+}
+
+/* Button styles */
+.carousel-control-prev i,
+.carousel-control-next i {
+    font-size: 45px;position:absolute;
+    color: #fff;
+}
+.carousel-control-prev i{left:50px;}
+.carousel-control-next i{right:50px;}
+.carousel-control-prev {
+    left: 10px;
+}
+
+.carousel-control-next {
+    right: 10px;
+}
+
+</style>
+<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+                           
+              
+                               
+<section class="slider">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-12 col-lg-12 col-md-12 left-slider nopad">
+                <!-- Carousel -->
+                <div id="demo" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3500">
+                    <!-- Indicators/dots -->
+                    <div class="carousel-indicators">
+                                                <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+                                                <button type="button" data-bs-target="#demo" data-bs-slide-to="1" class=""></button>
+                                                <button type="button" data-bs-target="#demo" data-bs-slide-to="2" class=""></button>
+                                            </div>
+
+                    <!-- The slideshow/carousel -->
+                    <div class="carousel-inner">
+                                                <div class="   carousel-item active">
+                            <img src="https://labour.karnataka.gov.in/uploads/storage/slids/1562661450.jpg" alt="Slider Image" class="d-block itbt_hmslide" style="width:100%">
+                            
+                            <!-- Check if both fields are empty or contain only # -->
+                                                    </div>
+                                                <div class="   carousel-item ">
+                            <img src="https://labour.karnataka.gov.in/uploads/storage/slids/1562660166.jpg" alt="Slider Image" class="d-block itbt_hmslide" style="width:100%">
+                            
+                            <!-- Check if both fields are empty or contain only # -->
+                                                    </div>
+                                                <div class="   carousel-item ">
+                            <img src="https://labour.karnataka.gov.in/uploads/storage/slids/1546409408.jpg" alt="Slider Image" class="d-block itbt_hmslide" style="width:100%">
+                            
+                            <!-- Check if both fields are empty or contain only # -->
+                                                        <div class="car-layer">
+                                <div class="homepageSliderHeading">
+                                    <p>#</p>
+                                </div>
+                                <div class="homepageSliderDesc">
+                                    <p class="white-text">.</p>
+                                </div>
+                                <div class="homePagesliderVideo">
+                                    <a href="#.">
+                                        <button>Read more</button>
+                                    </a>
+                                    <a href="#.">
+                                        <button>Contact Us</button>
+                                    </a>
+                                </div>
+                            </div>
+                                                    </div>
+                                            </div>
+
+                    <!-- Play/Pause Button -->
+                    <button id="playPauseButton" class="carousel-control-playpause btn btn-default">
+                        <i class="fas fa-pause"></i> <!-- Initial icon: pause -->
+                    </button>
+
+                    <!-- Left and right controls/icons -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+                        <i class="fas fa-angle-left"></i>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+                        <i class="fas fa-angle-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<script>
+var carouselElement = document.getElementById('demo');
+var carousel = new bootstrap.Carousel(carouselElement, {
+    interval: 7500, // Carousel interval
+
+    ride: 'carousel'    // Do not pause on hover
+});
+console.log(new bootstrap.Carousel(document.getElementById('demo')));
+var playPauseButton = document.getElementById('playPauseButton');
+var isPlaying = true; // Start with autoplay enabled
+
+playPauseButton.addEventListener('click', function() {
+    if (isPlaying) {
+        carousel.pause(); // Pause the carousel
+        playPauseButton.innerHTML = '<i class="fa fa-play"></i>'; // Change icon to play
+    } else {
+        carousel.cycle(); // Resume the carousel
+        playPauseButton.innerHTML = '<i class="fa fa-pause"></i>'; // Change icon to pause
+    }
+    isPlaying = !isPlaying; // Toggle the state
+});
+
+</script>
+
+
+
+
+
+<style type="text/css">
+
+.news-container {
+width: 100%;
+    overflow: hidden;
+    border: 1px solid #000;
+    position: relative;
+    padding: 0px;
+    margin: 0;
+}
+.news_count_front span {
+    width: 27px;
+    height: 20px;
+    display: block;
+    padding-top: 2px;
+
+    z-index: 9999;
+}
+.news_label,.news_label:hover{    position: absolute;
+    left: 0;
+    z-index: 1;background: #f33636 ;}
+
+.news-wrapper {
+    display: flex;
+    transition: transform 0.5s ease;
+    width: 100%; /* Adjust to contain all news items */
+}
+.news-item a{display: flex;}
+.news-item {
+min-width: 100%;
+    padding: 2px;
+    background: #ffffff;
+    border-right: 2px solid #ddd;
+    text-align: center;
+    color: black;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.controls {
+    position: absolute;
+    top: 50%;
+    right: 0px;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: row;
+}
+
+.news button {
+    padding: 8px 15px;
+    margin-left: 0px;
+    border: none;
+    background-color: #464646;
+    color: white;
+    cursor: pointer;    padding-top: 14px;z-index:1;
+}
+#pause{width: 42px;}
+
+.news button:hover {
+    background-color: #515253;
+}
+</style>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-12 news-container news">
+            <button id="view_news_btn" class="pull-left news_label" data-bs-toggle="modal" data-bs-target="#newsModal">
+                <i class="fa fa-newspaper-o"></i>                 News and Events                 
+            </button>
+            <div class="news-wrapper">
+                                                            <div class="news-item col-md-12">
+                            <a href="https://karmikaspandana.karnataka.gov.in/page/New+Labour+Codes/en">
+                                <div class="dflex lncombo">
+                                <span class="news_count_front "><span> 1</span></span> 
+                                  <!-- Display New label -->
+                               
+                                <span class="news_count">
+                                    5 years ago                                </span>
+                            </div>
+                                <span class="pcontent"> New Labour Codes  </span>
+                            </a>
+                        </div>
+                                            <div class="news-item col-md-12">
+                            <a href="https://labour.karnataka.gov.in/uploads/media_to_upload1742903879.pdf">
+                                <div class="dflex lncombo">
+                                <span class="news_count_front "><span> 2</span></span> 
+                                  <!-- Display New label -->
+                               
+                                <span class="news_count">
+                                    One year ago                                </span>
+                            </div>
+                                <span class="pcontent"> Regarding the publication of the final seniority list of Senior Specialists/Junior Specialists/Chief Insurance Medical Officers/Senior Insurance Medical Officers/Insurance Medical Officer Cadres working in Employees State Insurance Scheme Medical Services as on 01-11-2024.  </span>
+                            </a>
+                        </div>
+                                            <div class="news-item col-md-12">
+                            <a href="https://labour.karnataka.gov.in/uploads/media_to_upload1775720265.pdf">
+                                <div class="dflex lncombo">
+                                <span class="news_count_front "><span> 3</span></span> 
+                                  <!-- Display New label -->
+                               
+                                <span class="news_count">
+                                    4 weeks ago                                </span>
+                            </div>
+                                <span class="pcontent"> Regarding the publication of the General Final seniority list of Senior Specialists/Junior Specialists/Chief Insurance Medical Officers/Senior Insurance Medical Officers/Insurance Medical Officer and Chief Dental Surgeon Cadres working in Employees State Insurance Scheme Medical Services as on 01-01-2026 for the year 2026.   </span>
+                            </a>
+                        </div>
+                                            <div class="news-item col-md-12">
+                            <a href="https://labour.karnataka.gov.in/uploads/media_to_upload1772021549.pdf">
+                                <div class="dflex lncombo">
+                                <span class="news_count_front "><span> 4</span></span> 
+                                  <!-- Display New label -->
+                               
+                                <span class="news_count">
+                                    2 months ago                                </span>
+                            </div>
+                                <span class="pcontent"> Regarding the publication of the Provisional seniority list of Senior Specialists/Junior Specialists/Chief Insurance Medical Officers/Senior Insurance Medical Officers/Insurance Medical Officer and Chief Dental Surgeon Cadres working in Employees State Insurance Scheme Medical Services as on 01-01-2026.  </span>
+                            </a>
+                        </div>
+                                            <div class="news-item col-md-12">
+                            <a href="https://labour.karnataka.gov.in/uploads/media_to_upload1750329418.pdf">
+                                <div class="dflex lncombo">
+                                <span class="news_count_front "><span> 5</span></span> 
+                                  <!-- Display New label -->
+                               
+                                <span class="news_count">
+                                    11 months ago                                </span>
+                            </div>
+                                <span class="pcontent">  Karnataka Employees State Insurance Scheme (Medical) Services (Recruitment) Rule, 2025.  </span>
+                            </a>
+                        </div>
+                                            <div class="news-item col-md-12">
+                            <a href="https://labour.karnataka.gov.in/uploads/media_to_upload1746600061.pdf">
+                                <div class="dflex lncombo">
+                                <span class="news_count_front "><span> 6</span></span> 
+                                  <!-- Display New label -->
+                               
+                                <span class="news_count">
+                                    12 months ago                                </span>
+                            </div>
+                                <span class="pcontent"> Final Seniority List of Assistant Dental Surgeons/Chief Dental Surgeons of Employees State Insurance Scheme Medical Services Department as on 01-11-2024.  </span>
+                            </a>
+                        </div>
+                                            <div class="news-item col-md-12">
+                            <a href="https://labour.karnataka.gov.in/uploads/media_to_upload1743855705.pdf">
+                                <div class="dflex lncombo">
+                                <span class="news_count_front "><span> 7</span></span> 
+                                  <!-- Display New label -->
+                               
+                                <span class="news_count">
+                                    One year ago                                </span>
+                            </div>
+                                <span class="pcontent"> Regarding publication of the general provisional seniority list of Assistant Dental Surgeons/Chief Dental Surgeons cadre of Workers' State Insurance Scheme Medical Services Department as on 01-11-2024.  </span>
+                            </a>
+                        </div>
+                                                </div>
+
+            <div class="controls">
+                <button id="view_news" data-bs-toggle="modal" data-bs-target="#newsModal">
+                    <i class="fa fa-eye" aria-hidden="true"></i> Read All                </button>
+                <button id="prev"><i class="fa fa-chevron-left" aria-hidden="true"></i></button>
+                <button id="pause"><i class="fa fa-pause" aria-hidden="true"></i></button>
+                <button id="next"><i class="fa fa-chevron-right" aria-hidden="true"></i></button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal with static backdrop -->
+<div class="modal" id="newsModal" tabindex="-1" data-bs-backdrop="static" aria-labelledby="newsModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="newsModalLabel">Latest News</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                                                             <p>
+                            <strong>
+                                <span class="news_count_pop "> 1:</span> 
+                                 <!-- Display New label -->
+                            </strong>
+                                        <a href="https://karmikaspandana.karnataka.gov.in/page/New+Labour+Codes/en" class="plain_a"> New Labour Codes  </a>
+                            <span class="news_count">
+                                5 years ago                            </span>
+                        </p>
+                                            <p>
+                            <strong>
+                                <span class="news_count_pop "> 2:</span> 
+                                 <!-- Display New label -->
+                            </strong>
+                                        <a href="https://labour.karnataka.gov.in/uploads/media_to_upload1742903879.pdf" class="plain_a"> Regarding the publication of the final seniority list of Senior Specialists/Junior Specialists/Chief Insurance Medical Officers/Senior Insurance Medical Officers/Insurance Medical Officer Cadres working in Employees State Insurance Scheme Medical Services as on 01-11-2024.  </a>
+                            <span class="news_count">
+                                One year ago                            </span>
+                        </p>
+                                            <p>
+                            <strong>
+                                <span class="news_count_pop "> 3:</span> 
+                                 <!-- Display New label -->
+                            </strong>
+                                        <a href="https://labour.karnataka.gov.in/uploads/media_to_upload1775720265.pdf" class="plain_a"> Regarding the publication of the General Final seniority list of Senior Specialists/Junior Specialists/Chief Insurance Medical Officers/Senior Insurance Medical Officers/Insurance Medical Officer and Chief Dental Surgeon Cadres working in Employees State Insurance Scheme Medical Services as on 01-01-2026 for the year 2026.   </a>
+                            <span class="news_count">
+                                4 weeks ago                            </span>
+                        </p>
+                                            <p>
+                            <strong>
+                                <span class="news_count_pop "> 4:</span> 
+                                 <!-- Display New label -->
+                            </strong>
+                                        <a href="https://labour.karnataka.gov.in/uploads/media_to_upload1772021549.pdf" class="plain_a"> Regarding the publication of the Provisional seniority list of Senior Specialists/Junior Specialists/Chief Insurance Medical Officers/Senior Insurance Medical Officers/Insurance Medical Officer and Chief Dental Surgeon Cadres working in Employees State Insurance Scheme Medical Services as on 01-01-2026.  </a>
+                            <span class="news_count">
+                                2 months ago                            </span>
+                        </p>
+                                            <p>
+                            <strong>
+                                <span class="news_count_pop "> 5:</span> 
+                                 <!-- Display New label -->
+                            </strong>
+                                        <a href="https://labour.karnataka.gov.in/uploads/media_to_upload1750329418.pdf" class="plain_a">  Karnataka Employees State Insurance Scheme (Medical) Services (Recruitment) Rule, 2025.  </a>
+                            <span class="news_count">
+                                11 months ago                            </span>
+                        </p>
+                                            <p>
+                            <strong>
+                                <span class="news_count_pop "> 6:</span> 
+                                 <!-- Display New label -->
+                            </strong>
+                                        <a href="https://labour.karnataka.gov.in/uploads/media_to_upload1746600061.pdf" class="plain_a"> Final Seniority List of Assistant Dental Surgeons/Chief Dental Surgeons of Employees State Insurance Scheme Medical Services Department as on 01-11-2024.  </a>
+                            <span class="news_count">
+                                12 months ago                            </span>
+                        </p>
+                                            <p>
+                            <strong>
+                                <span class="news_count_pop "> 7:</span> 
+                                 <!-- Display New label -->
+                            </strong>
+                                        <a href="https://labour.karnataka.gov.in/uploads/media_to_upload1743855705.pdf" class="plain_a"> Regarding publication of the general provisional seniority list of Assistant Dental Surgeons/Chief Dental Surgeons cadre of Workers' State Insurance Scheme Medical Services Department as on 01-11-2024.  </a>
+                            <span class="news_count">
+                                One year ago                            </span>
+                        </p>
+                                                </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Add the CSS for blinking effect -->
+<style>
+@keyframes blink {
+    0% { 
+       color: #000000;
+       background-color: #dadada;
+    }
+    40% { 
+         color: #000000;
+         background-color: #dadada;
+    }
+    50% { 
+        color: white; 
+        background-color: red; 
+    }
+    60% { 
+        color: white; 
+        background-color: red; 
+    }
+    100% { 
+         color: #000000;
+         background-color: #dadada;
+    }
+}
+
+.blinking {
+    animation: blink 1s infinite; /* Adjusted to 1s for a smooth transition */
+}
+
+#view_news:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--primary-color);
+    filter: brightness(0.7);
+    z-index: -1;
+}
+.new {
+ font-weight: normal;
+    margin-left: 5px;
+    position: absolute;
+    left: 3.7%;
+    top: -3px;
+    padding: 0px 6px;
+    border-radius: 8px;
+    font-size: 11px;
+    padding-top: 4px;
+}
+.new2{    font-weight: normal;
+    margin-left: 5px;
+    left: 7%;
+    top: -7px;
+    z-index: 9;
+    padding: 2px 7px;
+    border-radius: 9px;
+    font-size: 14px;
+    padding-top: 4px;
+    height: 23px;
+    margin-top: 4px;}
+</style>
+
+
+<script>
+ $(document).ready(function() {
+    const newsWrapper = $('.news-wrapper');
+    const newsItems = $('.news-item');
+    const newsCount = newsItems.length;
+    let currentIndex = 0;
+    let interval;
+    let isPaused = false;
+
+    // Function to move to a specific index
+    function goToNews(index) {
+        const offset = -index * 100; // 100% width of each news item
+        newsWrapper.css('transform', `translateX(${offset}%)`);
+        currentIndex = index;
+    }
+
+    // Move to the next news
+    function nextNews() {
+        if (currentIndex < newsCount - 1) {
+            goToNews(currentIndex + 1);
+        } else {
+            goToNews(0); // Loop back to the first news item
+        }
+    }
+
+    // Move to the previous news
+    function prevNews() {
+        if (currentIndex > 0) {
+            goToNews(currentIndex - 1);
+        } else {
+            goToNews(newsCount - 1); // Loop back to the last news item
+        }
+    }
+
+    // Auto-scroll function
+    function startAutoScroll() {
+        interval = setInterval(function() {
+            nextNews();
+        }, 5000); // Scroll every 5 seconds
+    }
+
+    // Stop auto-scroll
+    function stopAutoScroll() {
+        clearInterval(interval);
+    }
+
+    // Restart auto-scroll after manual action with full 5-second delay
+    function resetAutoScroll() {
+        stopAutoScroll();  // Stop the current interval
+        startAutoScroll(); // Restart with a fresh interval
+    }
+
+    // Initial auto-scroll
+    startAutoScroll();
+
+    // Button controls
+    $('#next').click(function() {
+        stopAutoScroll();  // Stop to avoid conflicts
+        nextNews();        // Manually move to the next news
+        resetAutoScroll(); // Restart the auto-scroll timer
+    });
+
+    $('#prev').click(function() {
+        stopAutoScroll();  // Stop to avoid conflicts
+        prevNews();        // Manually move to the previous news
+        resetAutoScroll(); // Restart the auto-scroll timer
+    }); 
+
+    // Pause and resume scrolling, and change the icon
+    $('#pause').click(function() {
+        if (isPaused) {
+            startAutoScroll();
+            $(this).html('<i class="fa fa-pause" aria-hidden="true"></i>'); // Change to pause icon
+        } else {
+            stopAutoScroll();
+            $(this).html('<i class="fa fa-play" aria-hidden="true"></i>'); // Change to play icon
+        }
+        isPaused = !isPaused; // Toggle the pause state
+    });
+
+    // Pause auto-scroll on hover
+    $('.news-container').mouseenter(function() {
+        stopAutoScroll();
+    });
+
+    // Resume auto-scroll when mouse leaves the news container (only if not paused)
+    $('.news-container').mouseleave(function() {
+        if (!isPaused) {
+            resetAutoScroll(); // Ensure the timer is reset when leaving
+        }
+    });
+});
+
+</script>
+
+
+
+
+<div class="show">
+
+
+
+
+
+   
+
+
+
+<section class="kiadba_bg ">
+    <div class=" container intro_container">
+    <div class="row">
+                   <div class="owl-carousel owl-theme owl-one owl-loaded owl-drag  owl-intro-slide">
+  <div class="owl-stage-outer">
+    <div class="owl-stage">
+          
+             </div>
+    </div>  <button id="playStopButton_kiadb" class="pause"><span>Pause</span></button>
+
+</div>
+               </div> 
+
+                   
+ 
+          </div>
+
+</section>
+
+
+
+
+
+
+
+
+     <style type="text/css">
+       
+
+
+#playStopButton_kiadb {
+    margin-bottom: 10px;
+    padding: 4px 8px;
+    background-color: #505050;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+    display: inline-block;
+    position: absolute;right: -28px;bottom: 14%; 
+}
+
+#playStopButton_kiadb.play {
+    background-color: #28a745; /* Green for play */
+}
+
+#playStopButton_kiadb.stop {
+    background-color: #dc3545; /* Red for stop */
+}
+
+#playStopButton_kiadb:hover {
+    opacity: 0.9;
+}
+
+     </style></div>
+<div class="hide">
+
+
+   
+       <section class="about">
+         <div class="container about-div">
+             <div class="col-lg-12">
+                <div class="row about-div-inner">
+
+
+
+
+                    <div class="col-sm-6 col-lg-6">
+                        <div class="aboutITBTCenterSection">
+                            <div class="line"></div>
+                            <p class="aboutITBTTitle"></p>
+                            <p class="aboutDesc"></p>
+                            <p class="aboutDesc2">                            </p>
+                         
+                            <a href="" class="no-dec"><div class="aboutUsButton"><button>Know more about us</button></div></a>
+                        </div>    
+                    </div>
+
+
+
+                  
+                </div>
+             </div>
+
+
+         </div>   
+     
+
+       </section>
+</div>
+<div class=" infobox_container">
+
+<div class="row">
+<div class="col-md-6 col-sm-12 col-lg-6 col-sx-12 info_box show">
+
+
+
+<div class="  no-mar documents shadow-box infobox_4" >	
+	<div class="news-head">
+		<div class="text-center black-title">
+			<h3 class="docs_ghead"><i class="fa fa-files-o"> </i> INTRODUCTION		<p class="box_subheader"></p>
+		</h3>
+		</div>
+	</div>	
+<!-- <a href="" class="ribbon-sm">Read All News</a> -->
+<div id="accordian" class="scms-acc infobox_2">
+		<ul class='navbar-nav mr-auto mb-2 mb-lg-0 dept_docssam'><li class='nav-item level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/en'><i class='fa fa-home fs-35'></i></a></li><li class='nav-item  level_0'><a class='nav-link' href='https://klwb.karnataka.gov.in/'><i class=''></i> Karnataka Labour Welfare Board</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://ksuwssb.karnataka.gov.in/'><i class=''></i> Karnataka State Unorganized Worker Social Security Board</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://karbwwb.karnataka.gov.in/'><i class=''></i> Karnataka Building and Other Construction Workers Welfare Board</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://esisms.karnataka.gov.in/'><i class=''></i> Employee s State Insurance Scheme (Medical Services)</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://esuraksha.karnataka.gov.in/'><i class=''></i> Department of Factories  Boilers  Industrial Safety & Health</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://karmikaspandana.karnataka.gov.in/'><i class=''></i> Labour Commissioner Office</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/23/about-us/en'><i class=''></i> About Us</a></li></ul></div>
+</div>
+
+
+
+
+</div>
+<div class="col-md-6 col-sm-12 col-lg-6 col-sx-12 info_box show">
+
+
+
+<div class="  no-mar documents shadow-box infobox_4" >	
+	<div class="news-head">
+		<div class="text-center black-title">
+			<h3 class="docs_ghead"><i class="fa fa-files-o"> </i> SERVICES AND SCHEMES		<p class="box_subheader"></p>
+		</h3>
+		</div>
+	</div>	
+<!-- <a href="" class="ribbon-sm">Read All News</a> -->
+<div id="accordian" class="scms-acc infobox_2">
+		<ul class='navbar-nav mr-auto mb-2 mb-lg-0 dept_docssam'><li class='nav-item level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/en'><i class='fa fa-home fs-35'></i></a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/33/labour-social-security-and-welfare-schemes/en'><i class=''></i> Labour Social Security and Welfare Schemes</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/34/ashadeepa-scheme/en'><i class=''></i> Ashadeepa Scheme</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/32/karnataka-state-private-commercial-transport-workers-accident-benefit-scheme/en'><i class=''></i> Karnataka State Private Commercial Transport Workers Accident Benefit Scheme</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/31/ambedkar-karmika-sahaya-hasta-scheme/en'><i class=''></i> Ambedkar Karmika Sahaya Hasta Scheme</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/35/karnataka-building-and-other-construction-workers%E2%80%99-welfare-board-benefits/en'><i class=''></i> Karnataka Building and Other Construction Workers’ Welfare Board Benefits</a></li></ul></div>
+</div>
+
+
+
+
+</div>
+</div>
+
+<div class="row" >
+<div class="col-md-6 col-sm-12 col-lg-6 col-sx-12 info_box show" >
+
+
+
+<div class="  no-mar documents shadow-box infobox_4" >	
+	<div class="news-head">
+		<div class="text-center black-title">
+			<h3 class="docs_ghead"><i class="fa fa-files-o"> </i> Online Services		<p class="box_subheader"></p>
+		</h3>
+		</div>
+	</div>	
+<!-- <a href="" class="ribbon-sm">Read All News</a> -->
+<div id="accordian" class="scms-acc infobox_2">
+		<ul class='navbar-nav mr-auto mb-2 mb-lg-0 dept_docssam'><li class='nav-item level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/en'><i class='fa fa-home fs-35'></i></a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/storage/pdf-files/2020-21/final ksli-converted.pdf'><i class=''></i> Applications for Internships in Karnataka State Labour Institute</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://sevasindhu.karnataka.gov.in/Sevasindhu/English'><i class=''></i> Seva Sindhu</a></li><li class='nav-item  level_0'><a class='nav-link' href='http://sakala.kar.nic.in/'><i class=''></i> Sakal</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labouronline.kar.nic.in/home.aspx'><i class=''></i> Department Online Services</a></li></ul></div>
+</div>
+
+
+
+
+</div>
+<div class="col-md-6 col-sm-12 col-lg-6 col-sx-12 info_box show">
+
+
+
+<div class="  no-mar documents shadow-box infobox_4" >	
+	<div class="news-head">
+		<div class="text-center black-title">
+			<h3 class="docs_ghead"><i class="fa fa-files-o"> </i> Documents		<p class="box_subheader"></p>
+		</h3>
+		</div>
+	</div>	
+<!-- <a href="" class="ribbon-sm">Read All News</a> -->
+<div id="accordian" class="scms-acc infobox_2">
+		<ul class='navbar-nav mr-auto mb-2 mb-lg-0 dept_docssam'><li class='nav-item level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/en'><i class='fa fa-home fs-35'></i></a></li><li class='nav-item dropdown  level_0'><a class='nav-link dropdown-toggle' href='#https://labour.karnataka.gov.in/storage/pdf-files/courtcasedetails.pdf' role='button' data-bs-toggle='dropdown' data-bs-auto-close='outside'><i class=''></i> Court cases</a><ul class='dropdown-menu shadow sub-mnusam sub-mnu-0sam'><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/57/statistics/en'><i class=''></i> Statistics</a></li></ul></li><li class='nav-item dropdown  level_0'><a class='nav-link dropdown-toggle' href='https://labour.karnataka.gov.in/48/department-notification/en' role='button' data-bs-toggle='dropdown' data-bs-auto-close='outside'><i class=''></i> Department Notification</a><ul class='dropdown-menu shadow sub-mnusam sub-mnu-0sam'><li class='nav-item  level_1'><a class='nav-link' href='https://labour.karnataka.gov.in/66/2022-2023/en'><i class=''></i> 2022 2023</a></li><li class='nav-item  level_1'><a class='nav-link' href='https://labour.karnataka.gov.in/52/2014-15/en'><i class=''></i> 2014 15</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/49/2017-18/en'><i class=''></i> 2017 18</a></li><li class='nav-item  level_1'><a class='nav-link' href='https://labour.karnataka.gov.in/50/2016-17/en'><i class=''></i> 2016 17</a></li><li class='nav-item  level_1'><a class='nav-link' href='https://labour.karnataka.gov.in/48/2024-25/en'><i class=''></i> 2024 25</a></li><li class='nav-item  level_1'><a class='nav-link' href='https://labour.karnataka.gov.in/51/2015-16/en'><i class=''></i> 2015 16</a></li><li class='nav-item  level_1'><a class='nav-link' href='https://labour.karnataka.gov.in/53/2013-14/en'><i class=''></i> 2013 14</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/54/2018-19/en'><i class=''></i> 2018 19</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/55/2019---20/en'><i class=''></i> 2019 - 20</a></li></ul></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/45/department-orders/en'><i class=''></i> Department Orders</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/47/rules-and-regulations/en'><i class=''></i> Rules and Regulations</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/41/circulars/en'><i class=''></i> Circulars</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/42/reports/en'><i class=''></i> Reports</a></li><li class='nav-item  level_0'><a class='nav-link' href='https://labour.karnataka.gov.in/43/mpic/en'><i class=''></i> MPIC</a></li></ul></div>
+</div>
+
+
+
+
+</div>
+</div>
+
+</div>
+
+
+
+<div class="hide">
+
+    <section class="ourVertcals-container">
+        <div class="container outVerticals-div">
+            <div class="ourVerticalsDesc"><p class="head_verticle_main"></p></div>
+            <div class="ourVerticalsTitleDiv"><p class="head_verticle"> </p></div>
+        <div class="col-lg-12 col-sm-6">
+    <div class="row">
+        <div class="owl-carousel owl-theme  owl-loaded owl-drag owl-verticles Dept_veticles owl-lazy">
+            <div class="owl-stage-outer">
+                <div class="owl-stage">
+                                    </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+</div>
+       </section>
+
+
+
+<style>
+.head_verticle_main{color:#073d8d !important;margin-top:20px !important;}
+.head_verticle{color:black !important;margin-bottom:20px !important;}
+</style>
+</div>
+
+<div class="hide">
+
+
+
+
+	     <section class="ourVertcals-container latestNewsContainertab">
+        <div class="container outVerticals-div">
+          
+            <div class="ourVerticalsDesc"><p class="white-text"> </p></div>
+			  <div class="ourVerticalsTitleDiv"><p></p></div>
+        <div class="col-lg-12 col-sm-6">
+    <div class="row">
+        <div class="owl-carousel owl-theme  owl-loaded owl-drag owl-verticles owl-lazy">
+            <div class="owl-stage-outer">
+         <div class="owl-stage">
+    </div>
+
+
+<button id="playStopButton" class="play"><span> Play <span></button>
+            </div>
+        </div>
+    </div>
+</div>
+
+</div>
+       </section>
+</div>
+
+
+
+
+
+<!-- Achievements Container -->
+<section class="latestNewsContainergallery">
+    <div class="container ourPhotoGallery-Div">
+        <div class="ourPhotogalleryTitleParent">
+            <div class="line3"></div>
+            <div class="ourPhotoGallerySectionTitle"><p>Gallery</p></div>
+        </div>
+
+        <div class="card p-3 shadow trans-bg" style="width: 100%;">
+            <nav>
+                <div class="nav nav-tabs mb-3" id="nav-tab" role="tablist">
+                    <button class="nav-link active" id="nav-gallery-tab" data-bs-toggle="tab" data-bs-target="#nav-gallery" type="button" role="tab" aria-controls="nav-gallery" aria-selected="true">Photo Gallery</button>
+                    <button class="nav-link" id="nav-video-tab" data-bs-toggle="tab" data-bs-target="#nav-video" type="button" role="tab" aria-controls="nav-video" aria-selected="false">Videos</button>
+                    <button class="nav-link" id="nav-podcast-tab" data-bs-toggle="tab" data-bs-target="#nav-podcast" type="button" role="tab" aria-controls="nav-podcast" aria-selected="false">Podcast</button>
+               <button onclick="window.location.href='https://labour.karnataka.gov.in/gallery/en';" class="btn btn-info btn-sm pull-right theme-btn">
+    View All</button>
+                </div>
+            </nav>
+
+            <div class="tab-content p-3 border trans-bg" id="nav-tabContent">
+                <!-- Images Tab -->
+                <div class="tab-pane fade active show" id="nav-gallery" role="tabpanel" aria-labelledby="nav-gallery-tab">
+                    <div class="ourPhotoGallerySectionH1"></div>
+                    <div class="row gallery-div">
+                        <div class="row">                                    <div class="col-md-4 gallery-thumb">
+                                        <a href="https://labour.karnataka.gov.in/2/_gallery_/en">
+                                            <img width="100%" class="g-img" src="https://labour.karnataka.gov.in/uploads/storage/gallery/%E0%B2%9A%E0%B2%BF%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%97%E0%B2%B3%E0%B3%81/tradeunion1.jpg">
+                                            <span class="bg-images"></span>
+                                            <h3>Images</h3>
+                                        </a>
+                                    </div>
+                                                                        <div class="col-md-4 gallery-thumb">
+                                        <a href="https://labour.karnataka.gov.in/1/_gallery_/en">
+                                            <img width="100%" class="g-img" src="https://labour.karnataka.gov.in/uploads/storage/gallery/photos/PAPER%20CLIPS%20%285%29.jpg">
+                                            <span class="bg-images"></span>
+                                            <h3>ಫೋಟೋ</h3>
+                                        </a>
+                                    </div>
+                                    </div>                    </div>
+                </div>
+
+                <!-- Videos Tab -->
+                <div class="tab-pane fade" id="nav-video" role="tabpanel" aria-labelledby="nav-video-tab">
+                    <div class="row gallery-div">
+                        <div class="row"></div>                    </div>
+                </div>
+
+                <!-- Podcast Tab -->
+                <div class="tab-pane fade" id="nav-podcast" role="tabpanel" aria-labelledby="nav-podcast-tab">
+                    <div class="row gallery-div">
+                        <div class="row"></div>                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+<div class="social-icons">
+                <a href="https://www.youtube.com/" target="_blank" class="youtube">
+                <i class="fa fa-youtube"></i>
+            </a>
+                    <a href="https://www.youtube.com/" target="_blank" class="twitter">
+                <i class="fa fa-twitter"></i>
+            </a>
+                    <a href="https://www.facebook.com/" target="_blank" class="facebook">
+                <i class="fa fa-facebook"></i>
+            </a>
+        </div>
+
+<!---------------
+
+
+
+<div class="ceosong">
+  
+  <a href="https://hasiru.karnataka.gov.in/flowershow/login.aspx" target="_black">
+  <img src="https://horticulturedir.karnataka.gov.in/frontend/opt1/images/HortDept1.jpg"></a>
+    <a class="ceoclose"><i class="fa fa-close c1close"></i></a>
+  </div>
+  
+<style>
+  @media (max-width: 549px) and (min-width: 320px){
+  
+  
+  .ceosong{position:fixed;right:0;bottom:50px;z-index:99999;}
+  .ceosong img{width:50% !important;float:right;}
+  }
+  .ceosong{position:fixed;right:0;bottom:90px;z-index:99999;}
+  .hideceo{-webkit-animation: slide 0.5s forwards;
+    -webkit-animation-delay: 0.1s;
+    animation: slide 0.1s forwards;
+    animation-delay: 0.1s;transition: 1s;right: -1000px;position:fixed;display:none;}
+  .c1close{font-size: 16px;
+    position: absolute ;
+    background: #dddddd;
+    margin-right: -58px;
+    border: 1px solid #303030;
+    color: red;
+    height: 28px;
+    padding: 5px;
+    width: 28px;
+    right: 71px;
+    border-radius: 100px;}
+    
+    .ceosong img{width: 55%;
+    float: right;
+    margin-top: 37px;}
+  </style>---->
+
+
+
+
+<style>
+  .sbox img{height: 72px;}
+</style>
+<!------------------------------------------------------- Owl slider --------------------------------------------->
+
+<div>
+<div class="container" id="container_owl">
+<div class="owl-carousel owl-theme owl-links">
+
+  <a href="https://karnataka.gov.in/gokdirectory/en" target="_blank">
+    <div class="item1">
+      <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/CONTACT-DIRECTORY.png" id="manual">
+      Govt Contact Manual
+    </div>
+   </a>
+
+   <div data-toggle="modal" data-target="#myModal1">
+    <div class="item1">
+      <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/IMPORTENT-WEBSITES.png">
+      Important Websites
+    </div> 
+   </div>  
+    
+    <div data-toggle="modal" data-target="#myModal2">
+     <div class="item1">
+       <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/ceg11.png">
+       e-Governance Websites
+     </div>
+    </div>
+
+    <div data-toggle="modal" data-target="#myModal3">
+     <div class="item1">
+      <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/E-SERVICES.png">
+      e-Service Websites
+     </div>
+    </div> 
+
+    <div data-toggle="modal" data-target="#myModal4">
+     <div class="item1">
+      <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/STATISTICS-WEBSITES.png">
+      Statistics Websites
+     </div>
+    </div> 
+
+  
+
+
+         <div>
+      <a href="https://apps.karnataka.gov.in/kn"  target="_blank">
+     <div class="item1">
+      <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/MOBILE-APPS.png">
+      Government Apps
+     </div>
+     </a>
+    </div> 
+
+
+    
+
+
+
+   <div data-toggle="modal" data-target="#myModal6">
+    <div class="item1">
+      <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/CENTREL-GOVT-WEBSITES.png">
+      Central Govt Websites
+    </div>
+   </div> 
+
+   <div data-toggle="modal" data-target="#myModal7">
+    <div class="item1">
+      <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/TECHNICLE-WEBSITES.png">
+      Technical Websites
+    </div>
+   </div> 
+
+ 
+   <div data-toggle="modal" data-target="#myModal8">
+    <div class="item1">
+      <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/KANNADA-WEBSITES.png">
+       Kannada websites
+    </div>
+   </div> 
+
+  <div data-toggle="modal" data-target="#myModal9">
+    <div class="item1">
+      <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/COMMISSIONS.png">
+       Commission
+    </div>
+   </div> 
+    
+  <div data-toggle="modal" data-target="#myModal10">  
+    <div class="item1">
+      <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/LAW-COURT.png">
+      Law/Court
+    </div>
+   </div> 
+
+   <div data-toggle="modal" data-target="#myModal11">
+    <div class="item1">
+      <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/DOWNLOADS.png">
+      Downloads
+    </div>
+   </div> 
+
+   <a href="https://www.kstdc.co/" target="_blank">
+    <div class="item1">
+      <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/TOURIST-WEBSITE.png">
+      Tourist Websites
+    </div>
+   </a> 
+
+   <a href="https://ceg.karnataka.gov.in/frontend/opt1/pdfs/HOLIDAYSLIST2024.pdf" target="_blank">
+    <div class="item1">
+      <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/GOVERNMENT-HOLLIDAY.png">
+       Government Holidays
+    </div>
+   </a> 
+
+    
+</div>
+</div>
+</div>
+
+
+</div>
+
+
+
+<!------------------------------------------------- Modal content ---------------------------------------->
+
+
+<!-- Important Websites -->
+  <div class="modal fade" id="myModal1" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">Important Websites</h4>
+        </div>
+
+        <div class="modal-body">
+          <div class="container-fluid">
+        <div class="row">
+
+         <!----- <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+             <a href="https://karnataka.gov.in/department/kn" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/important_websites/webdirectory.png">
+              <p>Web-Directory</p>
+            </a>
+          </div>---->
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+             <a href="http://rajbhavan.karnataka.gov.in" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/important_websites/karnataka_rajbhavan.png">
+              <p>Raj-Bhavan</p>
+            </a>
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="https://cm.karnataka.gov.in/" target="_blank">  
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/important_websites/vidan_souda.png">
+            <p>Chief Minister</p>
+           </a> 
+          </div>
+
+		  
+		    <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="http://www.kla.kar.nic.in/assembly/assembly.htm" target="_blank">
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/important_websites/vidan_sabhe.png">
+            <p>Legislative Assembly</p>
+           </a> 
+          </div>
+       
+
+        </div>
+
+        <div class="row">
+           
+          
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="http://www.kla.kar.nic.in/council/" target="_blank">  
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/important_websites/vidan_parishat.png">
+            <p>Legislative Council</p>
+           </a> 
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="https://www.csogok.gov.in/" target="_blank">  
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/important_websites/vidan_souda.png">
+            <p>Chief Secretary</p>
+           </a> 
+          </div>
+
+          
+        </div>
+      </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+
+<!-- e-Governance -->
+  <div class="modal fade" id="myModal2" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">e - Governance</h4>
+        </div>
+
+        <div class="modal-body">
+          <div class="container-fluid">
+        <div class="row">
+  <div class="col-md-3 col-sm-6 col-xs-12 sbox" id="modal_icons">
+             <a href="https://ceg.karnataka.gov.in/" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/ceg11.png">
+              <p>C.E.G</p>
+            </a>
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+             <a href="https://webportal.karnataka.gov.in/" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/ceg/webportal logo.png">
+              <p>Web Portal</p>
+            </a>
+          </div>
+
+           <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+             <a href="https://ceg.karnataka.gov.in/aadhaar/public/" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/ceg/adhaar.png">
+              <p>Aadhaar</p>
+            </a>
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="https://eofficecitizen.karnataka.gov.in"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/ceg/eoffice.png">
+            <p>e-Office</p>
+           </a> 
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="https://eproc.karnataka.gov.in/eprocportal/pages/index.jsp?language=kn"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/ceg/esangraha.png">
+            <p>e-Procurement</p>
+           </a> 
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="https://hrms.karnataka.gov.in/" target="_blank">  
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/ceg/hrms.png">
+            <p>HRMS</p>
+           </a> 
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="https://ceg.karnataka.gov.in/krdh/public/" target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/ceg/krdh.png">
+            <p>KRDH</p>
+           </a> 
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="https://karunadu.karnataka.gov.in/KSWAN/pages/home.aspx"  target="_blank">  
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/ceg/kswan.png">
+            <p>KSWAN</p>
+           </a> 
+          </div>
+
+           <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="https://dpar.karnataka.gov.in" target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/ceg/krdh.png">
+            <p>DPAR</p>
+           </a> 
+          </div>
+
+           <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+            <a href="https://ceg.karnataka.gov.in/ksdc/public/" target="_blank"> 
+             <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/ceg/sdc.png">
+             <p>KSDC</p>
+            </a> 
+          </div>
+
+
+           <div class="col-md-3 col-sm-6 col-xs-12 sbox" id="modal_icons">
+             <a href="https://karnataka.data.gov.in" target="_blank">
+               <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/icons/kodi.jpg">
+              <p>Open Data</p>
+            </a>
+          </div>
+
+           <div class="col-md-3 col-sm-6 col-xs-12 sbox" id="modal_icons">
+             <a href="https://digilocker.gov.in" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/icons/digi.jpg">
+              <p>Digilocker</p>
+            </a>
+          </div>
+
+              <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="http://mahitikanaja.karnataka.gov.in/Department" target="_blank">  
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/eservices/kar.png">
+            <p>Mahiti Kanaja</p>
+           </a> 
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="http://nad.gov.in/Department" target="_blank">  
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1//images/icons/nad.png">
+            <p>NAD</p>
+           </a> 
+          </div>
+		  
+		     <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="https://ipgrs.karnataka.gov.in" target="_blank">  
+            <img src="https://egovernance.karnataka.gov.in/frontend/opt1/images/Janaspandana-logo.png" style="margin-top:13px;">
+            <p>IPGRS</p>
+           </a> 
+          </div>
+		  
+		  
+		  <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="https://ssp.karnataka.gov.in" target="_blank">  
+            <img src="https://egovernance.karnataka.gov.in/frontend/opt1/images/kar_logo.png" style="margin-top:13px;">
+            <p>State Scholarship Portal </p>
+           </a> 
+          </div>
+		  
+		  
+		  
+
+        </div>
+      </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+
+
+
+
+  <!-- e-services -->
+  <div class="modal fade" id="myModal3" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">e - Services</h4>
+        </div>
+
+        <div class="modal-body">
+          <div class="container-fluid">
+        <div class="row">
+
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+             <a href="http://www.sakala.kar.nic.in/" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/eservices/sakala.png">
+              <p>Sakala</p>
+            </a>
+          </div>
+
+           <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+             <a href="https://sevasindhu.karnataka.gov.in/Sevasindhu/Kannada?ReturnUrl=%2F" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/eservices/kar.png">
+              <p>Seva Sindhu</p>
+            </a>
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="https://erajyapatra.karnataka.gov.in/(S(trrt4chio0tzmuy54rnz01x3))/default.aspx?AcceptsCookies=yes"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/eservices/kar.png">
+            <p>e-Gazette</p>
+           </a> 
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="https://rtionline.karnataka.gov.in/"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/eservices/kar.png">
+            <p>Online RTI</p>
+           </a> 
+          </div>
+
+        </div>
+
+        <div class="row">
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="https://espandana.karnataka.gov.in" target="_blank">  
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/eservices/espandana.png">
+            <p>e-Spandana</p>
+           </a> 
+          </div>
+
+        
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="http://mahitikanaja.karnataka.gov.in/Department" target="_blank">  
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/eservices/kar.png">
+            <p>Mahiti Kanaja</p>
+           </a> 
+          </div>
+          
+
+        </div>
+      </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+  <!-- Statistics -->
+  <div class="modal fade" id="myModal4" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">Statistics</h4>
+        </div>
+
+        <div class="modal-body">
+          <div class="container-fluid">
+        <div class="row">
+
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+             <a href="https://esamiksha.gov.in/Karnataka/" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/Statistics/e-pragathi.png">
+              <p>e-Pragathi</p>
+            </a>
+          </div>
+
+           <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+             <a href="https://etaal.gov.in/etaal2/auth/default.aspx" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/Statistics/e_taal.png">
+              <p>e-Taal</p>
+            </a>
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="https://karnataka.data.gov.in"  target="_blank">  
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/Statistics/data.png">
+            <p>DATA</p>
+           </a> 
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="https://gazetteer.karnataka.gov.in/"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/Statistics/gazette.png">
+            <p>Karnataka Gazette</p>
+           </a> 
+          </div>
+
+        </div>
+
+        <div class="row">
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="http://stgpratibimba.karnataka.gov.in/cmdbstg1/public/" target="_blank">  
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/Statistics/pratibimba_cm_dashbaord.png">
+            <p>CM Dashboard</p>
+           </a> 
+          </div>
+
+        
+
+           <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+          </div>
+        </div>
+      </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Central Govt Websites -->
+  <div class="modal fade" id="myModal6" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">Central Government Websites</h4>
+        </div>
+
+        <div class="modal-body">
+          <div class="container-fluid">
+        <div class="row">
+
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+             <a href="https://loksabha.nic.in/" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/central_govt_websites/parliment_samsattu.png">
+              <p>Parliament</p>
+            </a>
+          </div>
+
+           <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+             <a href="https://presidentofindia.nic.in/" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/central_govt_websites/presidents_office.png">
+              <p>Presidents Office</p>
+            </a>
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="https://www.pmindia.gov.in/en/"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/central_govt_websites/prime_ministers.png">
+            <p>Prime Ministers Office</p>
+           </a> 
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="https://portal2.passportindia.gov.in/AppOnlineProject/welcomeLink"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/central_govt_websites/passport_seva.png">
+            <p>Passport Seva</p>
+           </a> 
+          </div>
+
+        </div>
+
+        <div class="row">
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="https://uidai.gov.in/" target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/central_govt_websites/adhaar.png">
+            <p>Aadhaar</p>
+           </a> 
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+            <a href="https://karunadu.karnataka.gov.in/karnatakabhavan/pages/home.aspx"  target="_blank">  
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/central_govt_websites/karnataka_bhavan.png">
+            <p>Karnataka Bhavan</p>
+           </a> 
+          </div>
+
+         
+
+
+  
+        </div>
+      </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+
+
+
+
+
+
+  <!-- Technical Websites -->
+  <div class="modal fade" id="myModal7" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">Technical Websites</h4>
+        </div>
+
+        <div class="modal-body">
+          <div class="container-fluid">
+        <div class="row">
+
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+             <a href="https://www.cdac.in/" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/technical_websites/cdac.png">
+              <p>CDAC</p>
+            </a>
+          </div>
+
+           <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+             <a href="https://www.nic.in/" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/technical_websites/nic.png">
+              <p>NIC</p>
+            </a>
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="http://www.stqc.gov.in/"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/technical_websites/stqc.png">
+            <p>STQC</p>
+           </a> 
+          </div>
+
+         
+
+        </div>
+
+        <div class="row">
+
+    
+
+        </div>
+      </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+
+
+
+
+
+  <!-- Kannada Websites -->
+  <div class="modal fade" id="myModal8" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">Kannada Websites</h4>
+        </div>
+
+        <div class="modal-body">
+          <div class="container-fluid">
+        <div class="row">
+
+
+           <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+             <a href="https://kannadasiri.karnataka.gov.in/" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/kannada_websites/kannada_culure_dept.png">
+              <p>Kannada & Culture</p>
+            </a>
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="https://kannadasahithyaparishattu.in/"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/kannada_websites/kannada_sahitya_parishat.png">
+            <p>Sahitya Parishat</p>
+           </a> 
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="https://kanaja.karnataka.gov.in/"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/kannada_websites/kanaja.png">
+            <p>kanaja</p>
+           </a> 
+          </div>
+
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+             <a href="https://kannadapraadhikaara.karnataka.gov.in/" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/kannada_websites/kannada_abhiruddi_pradikar.png">
+              <p>Development Authority</p>
+            </a>
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="https://ekannada.karnataka.gov.in/"  target="_blank"> 
+           <img class="ekan" src="https://ceg.karnataka.gov.in/frontend/opt1/images/e-kanada-logo.png">
+            <p>EKannada</p>
+           </a> 
+          </div>
+
+         
+
+        </div>
+
+        <div class="row">
+
+    
+
+        </div>
+      </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+
+
+
+
+
+  <!-- Commissions Websites -->
+  <div class="modal fade" id="myModal9" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">Commissions</h4>
+        </div>
+
+        <div class="modal-body">
+          <div class="container-fluid">
+        <div class="row">
+
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+             <a href="https://kshrc.karnataka.gov.in/english" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/commissions_websites/human_rights_kar.png">
+              <p>Karnataka State Human Right Commission</p>
+            </a>
+          </div>
+
+           <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+             <a href="https://kerc.karnataka.gov.in" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/commissions_websites/all_ayoga.png">
+              <p>Karnataka State Electricity commission</p>
+            </a>
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="https://karunadu.karnataka.gov.in/jnanaayoga/Pages/home.aspx"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/commissions_websites/all_ayoga.png">
+            <p>Karnataka Knowledge Commission</p>
+           </a> 
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="https://ceo.karnataka.gov.in"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/commissions_websites/all_ayoga.png">
+            <p>Karnataka State Election Commission</p>
+           </a> 
+          </div>
+
+      
+        </div>
+
+        <div class="row">
+
+            
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="https://kslsa.kar.nic.in/"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/commissions_websites/all_ayoga.png">
+            <p>Karnataka Legal Authority</p>
+           </a> 
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="https://kscpcr.karnataka.gov.in/english"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/commissions_websites/all_ayoga.png">
+            <p>Karnataka State Child Rights Commission</p>
+           </a> 
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="http://www.kscw.kar.nic.in/"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/commissions_websites/all_ayoga.png">
+            <p>Karnataka Women's Commission</p>
+           </a> 
+          </div>
+
+           <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+          <a href="https://kscdrc.karnataka.gov.in/english"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/commissions_websites/all_ayoga.png">
+            <p>Karnataka State Consumer Disputes Redressal Commission</p>
+           </a> 
+          </div>
+
+    
+
+        </div>
+      </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+
+
+
+
+
+
+  <!-- Law Courts -->
+  <div class="modal fade" id="myModal10" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">Law Courts</h4>
+        </div>
+
+        <div class="modal-body">
+          <div class="container-fluid">
+        <div class="row">
+
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+             <a href="https://main.sci.gov.in/" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/law_websites/supreeem_court.png">
+              <p>Supreme Court</p>
+            </a>
+          </div>
+
+           <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+             <a href="https://karnatakajudiciary.kar.nic.in/" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/law_websites/high_1_court.png">
+              <p>High Court</p>
+            </a>
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="https://districts.ecourts.gov.in/karnataka"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/law_websites/district_courts.png">
+            <p>District Courts</p>
+           </a> 
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="https://cgat.gov.in/catlive/index.php"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/law_websites/cat.png">
+            <p>Central Administrative Tribunal</p>
+           </a> 
+          </div>
+
+        </div>
+
+        <div class="row">
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="https://ksat.karnataka.gov.in/"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/law_websites/dpar.png">
+            <p>Karnataka State Administrative Tribunal</p>
+           </a> 
+          </div>
+    
+
+        </div>
+
+      </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+  <!-- Downloads -->
+  <div class="modal fade" id="myModal11" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">Downloads</h4>
+        </div>
+
+        <div class="modal-body">
+          <div class="container-fluid">
+        <div class="row">
+
+
+        
+
+           <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+             <a href="https://ceg.karnataka.gov.in/frontend/opt1/application_download/nudi_6.0_setup.exe" target="_blank">
+              <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/downloads_websites/nudi.png">
+              <p>NUDI</p>
+            </a>
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavender;text-align: center;">
+           <a href="https://www.cdac.in/index.aspx?id=ev_corp_gist_go_translate"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/downloads_websites/go_translate_cdac.png">
+            <p>GO Translate CDAC</p>
+           </a> 
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="https://ceg.karnataka.gov.in/frontend/opt1/application_download/setup_espeak.exe"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/downloads_websites/e_speak.png">
+            <p>e-Speak</p>
+           </a> 
+          </div>
+
+          <div class="col-md-3 col-sm-6 col-xs-12 sbox" style="background-color:lavenderblush;text-align: center;">
+           <a href="https://play.google.com/store/apps/details?id=com.voicenotes.kannada&hl=en"  target="_blank"> 
+            <img src="https://ceg.karnataka.gov.in/frontend/opt1/images/modal_icons/downloads_websites/kan_voice_notes.png">
+            <p>kannada Voice Notes</p>
+           </a> 
+          </div>
+
+
+         
+
+        </div>
+
+        <div class="row">
+
+    
+
+        </div>
+      </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  
+  
+  
+  
+<div class="modal fade" id="screen_reader_en" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+        
+          <!-- Modal content-->
+          <div class="modal-content">
+            <div class="modal-header">
+           
+              <h4 class="modal-title">Screen Reader Access </h4>
+            </div>
+
+            <div class="modal-body" style="overflow-x: auto;">
+              <p>The website complies with World Wide Web Consortium (W3C) Web Content Accessibility Guidelines (WCAG) 2.0 level AA. This will enable people with visual impairments access the website using assistive technologies, such as screen readers. The information of the website is accessible with different screen readers, such as JAWS, NVDA, SAFA, Supernova and Window-Eyes.</p>
+              <p>Following table lists the information about different screen readers:</p>
+
+              <table class="table table-bordered">
+              <thead>
+                <tr>
+                  <th>Sl.No</th>
+                  <th>Screen Reader</th>
+                  <th>Website</th>
+                  <th>Free/ Commercial</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Non Visual Desktop Access (NVDA)</td>
+                  <td><a href="http://www.nvda-project.org/" target="_blank">http://www.nvda-project.org/</a>(External website that opens in a new window)</td>
+                  <td>Free</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>JAWS</td>
+                  <td><a href="https://www.freedomscientific.com/products/software/jaws/" target="_blank">http://www.freedomscientific.com</a>(External website that opens in a new window)</td>
+                  <td>Commercial</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Window-Eyes</td>
+                  <td><a href="http://www.gwmicro.com/" target="_blank">http://www.gwmicro.com</a>(External website that opens in a new window)</td>
+                  <td>Commercial</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td>System Access To Go</td>
+                  <td><a href="http://www.satogo.com/" target="_blank">http://www.satogo.com/</a>(External website that opens in a new window)</td>
+                  <td>Free</td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td>WebAnywhere</td>
+                  <td><a href="http://webinsight.cs.washington.edu/" target="_blank">http://webinsight.cs.washington.edu/</a>(External website that opens in a new window)</td>
+                  <td>Free</td>
+                </tr>
+              </tbody>
+              </table>
+            </div>
+  <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+    
+      </div>
+           
+          </div>
+          
+        </div>
+      </div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js"></script>
+
+
+
+<style>
+
+.search-box {
+  position: relative;
+  height: 25px;
+  background: #2f3640;
+  border-radius: 40px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  width: 25px;
+  transition: 0.4s;
+  overflow: hidden;
+}
+.acts_table td, .acts_table p, .acts_table a {
+    background: #350dff;
+    color: white !important;
+}
+.search-box.active {
+  width: 240px;
+  background: #fff;
+  box-shadow: 0 0 8px rgba(0,0,0,0.3);
+}
+
+.dpal-gserach-btn{color: white;padding: 6px;}
+
+.search-btn {
+  color: #fff;
+  transition: 0.4s;
+  z-index: 1;background: transparent;border:0px;
+
+  margin-left: -10px;margin-top: 6px;
+}
+
+.search-box.active .search-btn {
+  color: #2f3640;
+}
+
+.search-txt {
+  border: none;
+  background: none;
+  outline: none;
+  padding: 0;
+  color: #2f3640;
+  font-size: 16px;
+  width: 0;
+  transition: 0.4s;
+  /*margin-left: 10px;*/
+  z-index: 0;
+}
+
+.search-box.active .search-txt {
+  width: 100%;
+}
+    /* First Modal Styles */
+    .kswdc_modal-body p {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+    .kswdc_pop_img{width: 100%;}
+    .kswdc_dflex{display: flex;}
+    
+    /* Second Modal Styles */
+    .kswdc_modal-body2 p {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+    .kswdc_pop_img2 {width: 100%;}
+    .kswdc_dflex2 {display: flex;}
+</style>
+
+
+<script>
+    $(document).ready(function(){
+      var path = window.location.pathname.replace(/^\/|\/$/g, '');
+      var segments = path === '' ? [] : path.split('/');
+
+      if (segments.length <= 1) {
+        // Show first modal if active
+        
+        // Show second modal if active (with delay to avoid conflict)
+              }
+    });
+</script>
+<style type="text/css">
+.mongologo{display:none !important;}
+td,th{color:black !important;}
+  .modal{background: #0e0e0ebf;}
+  .footer{width:100% !important;}
+      .modal-body{color: black;}
+    .foot-bottom{   display: flex;
+    background: #333434;
+    margin: 0;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;}
+    .vhide{visibility: hidden;}
+    .lineDiv2,.lineDiv1{background-color: goldenrod !important;}
+        i.fa.fa-angle-right {
+    padding-right: 8px;
+}
+
+.footerSectionDetails a{color: white !important;}
+
+.footer_container li,.footer_container a{cursor: pointer;color:white;}
+  .modal-title{width: -webkit-fill-available}
+  .cls-btn{padding: 8px 10px 0px 10px;}
+</style>
+
+
+
+
+
+<section class="footer_container">
+    <div class="container footerSection_Div">
+        <div class="row">
+          <div class="col-lg-4">
+            <div class="footerSectionDetails">
+                <div class="footerSectionTitle"><p>Disclaimer</p></div>
+                <div class="lineDiv"> 
+                    <div class="lineDiv1"></div>
+                    <div class="lineDiv2"></div>
+                </div>
+                <div class="footerSectionP"><p>
+                       Please note that this page also provides links to the websites / web pages of Govt. Ministries/Departments/Organisations. <br>The content of these websites are owned by the respective organisations and they may be contacted for any further information or suggestion
+                    </p>
+                </div>
+            </div>
+          </div>
+          
+           <div class="col-lg-4">
+
+            <div class="footerSectionDetails">
+                <div class="footerSectionTitle"><p> Website Policies and Guidelines </p></div>
+                <div class="lineDiv"> 
+                    <div class="lineDiv1"></div>
+                    <div class="lineDiv2"></div>
+                </div>
+                <div class="footerSectionP1">
+                    <div>
+                         <ul class="list-unstyled">
+      <li data-bs-toggle="modal" data-bs-target="#myModalf3"><i class="fa fa-angle-right" aria-hidden="true"></i>Copyright Policy</li>
+      <li data-bs-toggle="modal" data-bs-target="#myModalf4"><i class="fa fa-angle-right" aria-hidden="true"></i>Hyperlinking Policy</li>
+      <li data-bs-toggle="modal" data-bs-target="#myModalf5"><i class="fa fa-angle-right" aria-hidden="true"></i>Security Policy</li>
+      <li data-bs-toggle="modal" data-bs-target="#myModalf6"><i class="fa fa-angle-right" aria-hidden="true"></i>Terms & Conditions</li>
+      <li data-bs-toggle="modal" data-bs-target="#myModalf7"><i class="fa fa-angle-right" aria-hidden="true"></i>Privacy Policy</li>
+
+      </ul> 
+                    </div>
+                </div>
+            </div>
+
+           </div>
+
+
+           <div class="col-lg-4">
+            <div class="footerSectionDetails">
+                <div class="footerSectionTitle "><p>Accessibility Resources</p></div>
+                <div class="lineDiv "> 
+                    <div class="lineDiv1"></div>
+                    <div class="lineDiv2"></div>
+					
+                </div><br>
+                <div class="footerSectionP"><p>
+                     <ul class="list-unstyled">
+                          <li><a href="https://labour.karnataka.gov.in/sitemap/kn"><i class="fa fa-angle-right" aria-hidden="true"></i>Sitemap </a></li>
+      <li data-bs-toggle="modal" data-bs-target="#myModalf8"><i class="fa fa-angle-right" aria-hidden="true"></i>Help</li>
+      <li data-bs-toggle="modal" data-bs-target="#myModalf9"><i class="fa fa-angle-right" aria-hidden="true"></i>Screen Reader Access</li>
+      <li><a href="https://ceg.karnataka.gov.in/guidelines/kn" ><i class="fa fa-angle-right" aria-hidden="true"></i>Guidelines</a></li>
+    </ul>
+                    </p>
+                </div>
+            </div>
+           </div>
+
+
+
+        </div>
+
+
+
+        <div class="lastUpdate">
+            <div><p>Last Updated: </p></div>
+            <div><p>Visitors Counter: 692190</p></div>
+            <div><p>Version: CeG/KRN 4.0</p></div>
+        </div>
+
+
+        <div class="contentOwner">
+            <p>  Content Owned and maintained by: Labour Department, Government of Karnataka </p>
+            <p>Designed , Developed & Hosted by: Centre for e-governance - Webportal karnataka government © 2026, All Rights Reserved.</p>
+        </div>
+
+    </div>
+</section>
+
+
+
+<div class="footer ">
+
+
+
+<ul class="list-inline foot-bottom">
+      <li>
+       <a href="https://www.meity.gov.in/" target="_blank" class="md-opjjpmhoiojifppkkcdabiobhakljdgm_doc"><img src="https://ceg.karnataka.gov.in/frontend/opt1/images/cm_logo/Meity_logo.png" class="footer_image"></a>
+      </li>
+      <li>
+       <a href="https://digitalindia.gov.in/" target="_blank" class="md-opjjpmhoiojifppkkcdabiobhakljdgm_doc"><img src="https://ceg.karnataka.gov.in/frontend/opt1/images/cm_logo/digital-india-logo.png" class="footer_image"></a>
+      </li> 
+      <li>
+       <a href="https://data.gov.in/" target="_blank" class="md-opjjpmhoiojifppkkcdabiobhakljdgm_doc"><img src="https://ceg.karnataka.gov.in/frontend/opt1/images/cm_logo/data-gov-logo.png" class="footer_image"></a>
+      </li>
+      <li>
+       <a href="https://www.india.gov.in/" target="_blank" class="md-opjjpmhoiojifppkkcdabiobhakljdgm_doc"><img src="https://ceg.karnataka.gov.in/frontend/opt1/images/cm_logo/india-gov-logo.png" class="footer_image"></a>
+      </li>
+      <li>
+       <a href="https://www.pmindia.gov.in/en/" target="_blank" class="md-opjjpmhoiojifppkkcdabiobhakljdgm_doc"><img src="https://ceg.karnataka.gov.in/frontend/opt1/images/cm_logo/pm-india-logo.png" class="footer_image"></a>
+      </li>
+
+      <li class="footer4_divider"></li>
+      <li></li>
+     <li>
+       <a href="https://guidelines.india.gov.in/"><img src="https://ceg.karnataka.gov.in/frontend/opt1/images/GIGW.jpeg" class="footer_image"></a>
+      </li>
+      <li>
+       <a href="https://www.w3.org/TR/WCAG22/"><img src="https://ceg.karnataka.gov.in/frontend/opt1/images/WCAG.jpeg" class="footer_image"></a>
+      </li> 
+      <li>
+      <a href="https://www.https.in/government-solutions"><img src="https://ceg.karnataka.gov.in/frontend/opt1/images/SSLcertificate.png" class="footer_image"></a>
+      </li>
+      <li>
+      <a href="https://www.w3schools.com/html/default.asp"><img src="https://ceg.karnataka.gov.in/frontend/opt1/images/w3c.png" class="footer_image"></a>
+      </li>
+      <li>
+      <a href="https://kannadapraadhikaara.karnataka.gov.in"><img src="https://ceg.karnataka.gov.in/frontend/opt1/images/kp_kn.jpeg" class="footer_image"></a>
+      </li>
+    </ul>
+</div>
+
+
+
+
+
+
+<!-------------------------------------------------------------------->
+  <!-- Copyright Policies -->
+  <div class="modal fade" id="myModalf3" role="dialog" data-bs-backdrop="static">
+    <div class="modal-dialog modal-lg">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          
+          <h4 class="modal-title">Copyright Policy</h4>
+		            <button type="button" class="btn btn-danger pull-right" data-bs-dismiss="modal">Close</button>
+        </div>
+        <div class="modal-body">
+         
+         <p class="copy_header">Copyright policy (if the published information is available free of any charge)</p>
+
+           <p>1)Information featured on this website can be re-published in any media form free
+               of any charge only with prior permission from us(CeG) or concerned respective authority which is owning the website, through email.</p>
+           <p>2)Information can be republished as it is available and not to be used in a distorted or misleading manner.</p>
+           <p>3)Where the material is being published or suggested to others, the source must be prominently acknowledged </p>
+           <p>4)13. However, the permission to reproduce this material does not extend to any material on this site, which is explicitly identified as being the copyright of a third party</p>
+          
+        <p class="copy_header">Copyright policy (if there is a provision to reuse published information)</p>
+        
+           <p>1)The information published on the website comes under copyright policy and obtaining authorization for their republish is a pre-requisite.</p>  
+
+           <p>2)To get permission one can mail to ………………..@.........</p>
+
+         
+        </div>
+   
+      </div>
+      
+    </div>
+  </div>
+
+
+  <!-------------------------------------------------------------------->
+  <!-- Hperlinking Policies -->
+  <div class="modal fade" id="myModalf4" role="dialog" data-bs-backdrop="static">
+    <div class="modal-dialog modal-lg">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          
+          <h4 class="modal-title">Hyperlinking Policy</h4>
+		    <button type="button" class="btn btn-danger pull-right" data-bs-dismiss="modal">Close</button>
+        </div>
+        <div class="modal-body">
+          
+         <p class="copy_header">(in case the respective department doesn’t need any permission to hyperlink in their website) </p>
+
+           <p>1)We do not object to you linking directly to the information that is hosted on our site and no prior permission is required for the same.</p>
+
+           <p>2)we do not permit our pages to be loaded into frames on other sites. Our Department’s pages must load into a newly opened browser window of the user.</p>
+
+        <p class="copy_header">(in case of hyperlink permission is necessary for the website)</p>
+        
+           <p>1)to provide any link or its form on this website, it is compulsory to procure permission. </p>  
+
+           <p>2)permission can be obtained from the Centre for e-governance by requesting to this email. pd.webportal@karnataka.gov.in</p>
+ 
+           <p>3)Before leaving this government website note: this contact button will lead to another website, to get more information on such new opened site, one must contact the concerned contacts registered on that website.</p>
+         
+
+        </div>
+     
+      </div>
+      
+    </div>
+  </div>
+   
+
+
+
+  <!-------------------------------------------------------------------->
+  <!-- Security Policies -->
+  <div class="modal fade" id="myModalf5" role="dialog" data-bs-backdrop="static">
+    <div class="modal-dialog modal-lg">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          
+          <h4 class="modal-title">Security Policy</h4>
+		    <button type="button" class="btn btn-danger pull-right" data-bs-dismiss="modal">Close</button>
+        </div>
+        <div class="modal-body">
+          
+           <p> 1) For site security purposes and to ensure that this service remains available to all users, this Government      computer system employs commercial software programs to monitor network traffic to identify unauthorized attempts to upload or change information, or otherwise cause damage.
+           </p><br>
+
+          <p>2)  Except for authorized law enforcement investigations, no other attempts are made to identify individual users or their usage habits. Raw data logs are used for no other purposes and are scheduled for regular deletion.
+          </p><br>
+
+          <p>3) Unauthorized attempts to upload information or change information on this service are strictly prohibited and may be punishable under the Indian IT Act (2000).</p><br>
+
+        </div>
+       
+      </div>
+      
+    </div>
+  </div>
+
+
+
+
+ <!-------------------------------------------------------------------->
+  <!-- Terms & Conditions -->
+  <div class="modal fade" id="myModalf6" role="dialog" data-bs-backdrop="static">
+    <div class="modal-dialog modal-lg">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          
+          <h4 class="modal-title">Terms & Conditions</h4>
+		    <button type="button" class="btn btn-danger pull-right" data-bs-dismiss="modal">Close</button>
+        </div>
+        <div class="modal-body">
+          
+          <p>1)This website is designed, developed, and maintained by the center for e-governance.</p><br>
+
+          <p>2) Though all efforts have been made to ensure the accuracy and currency of the content on this website, the same should not be construed as a statement of law or used for any legal purposes. In case of any ambiguity or doubts, users are advised to verify/check with the Department(s) and/or other source(s) and to obtain appropriate professional advice.</p><br>
+
+          <p>3) ) Under no circumstances will this Department be liable for any expense, loss or damage including, without limitation, indirect or consequential loss or damage, or any expense, loss or damage whatsoever arising from use, or loss of use, of data, arising out of or in connection with the use of this website.</p><br>
+
+          <p>4) These terms and conditions shall be governed by and construed in accordance
+          with the Indian Laws. Any dispute arising under these terms and conditions
+          shall be subject to the jurisdiction of the courts of India.</p><br>
+
+
+          <p>5) The information posted on this website could include hypertext links or
+          pointers to information created and maintained by non-Government/private
+          organisations. (Name of Department) is providing these links and pointers solely
+          for your information and convenience. When you select a link to an outside
+          website, you are leaving the website and are subject to
+          the privacy and security policies of the owners/sponsors of the outside website.</p><br>
+
+
+          <p>6) The concerned department does not guarantee the availability of such linked pages at all times.</p><br>
+
+          <p>7)The concerned department, cannot authorize the use of copyrighted materials contained in linked websites. Users are advised to request such authorization from the owner of the linked website.</p><br>
+
+          <p>8)The concerned  department does not guarantee that linked websites comply with Indian Government Web Guidelines</p>
+          <br>
+ 
+          <p>If the user visits the information and collects information or downloads files, the following elements may automatically download,</p>
+          
+          <ul>
+            <li>- your service domain, IP number, how visitors accessed our website.</li>
+            <li>- browsers and operating systems.</li> 
+            <li>- date and time of users’ visits.</li> 
+            <li>- URLs from which visitors accessed information.</li>
+            <li>- if the user has visited the website from other websites, details of that website</li>
+          </ul>
+ 
+
+         <h6>Cookies</h6>
+
+          <p>
+            When you visit some websites, they may download small pieces of software on your computer/browsing device known as cookies. Some cookies collect personal information to recognize your computer in the future. We only use non-persistent cookies or “per-session cookies”. 28 Per-session cookies serve technical purposes, like providing seamless navigation through this website. These cookies do not collect personal information on users and they are deleted as soon as you leave our website. The cookies do not permanently record data and they are not stored on your computer’s hard drive. The cookies are stored in memory and are only available during an active browser session. Again, once you close your browser, the cookie disappears.
+          </p>
+
+
+        </div>
+   
+      </div>
+      
+    </div>
+  </div>
+
+
+
+
+
+
+
+<!-------------------------------------------------------------------->
+  <!-- Privacy Policies -->
+  <div class="modal fade" id="myModalf7" role="dialog" data-bs-backdrop="static">
+    <div class="modal-dialog modal-lg">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          
+          <h4 class="modal-title">Privacy Policies</h4>
+		    <button type="button" class="btn btn-danger pull-right" data-bs-dismiss="modal">Close</button>
+        </div>
+        <div class="modal-body">
+          
+          <p class="copy_header">privacy policy : (when the website doesn’t collect any personal information)</p>
+            <p>
+              We collect no personal information, like names or addresses, when you visit our website. If you choose to provide that information to us, it is only used to fulfill your request for information
+            </p>
+
+          <p class="copy_header">user information: </p>
+            <p>
+              we do collect technical user details when a user visits the websites and visitor information such as the type of browser, server, and domain, date and time, details of documents downloaded are recorded, This information is only used to help us make the site more useful for you. With this data, we learn about the number of visitors to our site and the types of technology our visitors use. We never track or record information about individuals and their visits. (except in the case when directed by the court through a warrant) 
+            </p>
+
+          <p class="copy_header">cookies: </p>
+            <p>
+              Web sites provide a piece of software when visitors receive information on a website and they are called Cookies. No such cookies are used on this website. 
+            </p> 
+
+          <p class="copy_header">Email management: </p>
+            <p>
+             emails are stored when a user sends any information only for that instant and is used only to give information to them. these are not to be used for any purposes or to include in the contact list. without intimating the user, it won’t be revealed.
+            </p> 
+            
+          <p class="copy_header">collection of personal details:  </p>
+            <p>
+              if the user asks or provides any personal information, the details of its usage are mentioned. if you are not satisfied or suspicious about the details are given or wish to provide an opinion about the same, its necessary for you to contact assigned webmasters under ‘contact us’ section 
+
+              note: private pieces of information received under ‘Personal details’ will only be used to collect identity or elements for easy identification. 
+ 
+            </p> 
+            
+          <p class="copy_header">cookies: </p>
+            <p>
+              Web sites provide a piece of software when visitors receive information on a website and they are called Cookies. No such cookies are used on this website. 
+            </p>     
+
+            <h6 style="font-weight: 600;">if the user provides personal information.</h6>
+             <p>
+               1. We do not collect personal information for any purpose other than to respond to you (for example, to respond to your questions or provide subscriptions you have chosen). If you choose to provide us with personal information like filling out a Contact Us form, with an e-mail address or postal address, and submitting it to us through the website-we use that information to respond to your message and to help you get the information you have requested. We only share the information you give us with another Government agency if your question relates to that agency, or as otherwise required by law. 
+            </p>
+            <p>
+              2. Our website never collects information or creates individual profiles for commercial marketing. While you must provide an email address for a localized response to any incoming questions or comments to us, we recommend that you do NOT include any other personal information.
+            </p>
+
+          
+           <h6 style="font-weight: 600;">website security </h6>
+             <p>
+              1)to make the information available to all, to prevent unauthorized user entry, to stop harming or distorting information and keeping the security of the website in mind, also to handle user traffic, commercial software programs are used. 
+             </p>
+
+             <p>
+               2)Except for official law institutions, no attempts are made to personally identify the visitor or user.
+             </p>
+             
+             <p>3)Visitor information is subject to regular deletion</p>
+             <p>4)unauthorized users shall not add or change information available which can have legal consequences and may be subjected to fine under IT act (2000).</p>
+ 
+        </div>
+  
+      </div>
+      
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+<!-------------------------------------------------------------------->
+  <!-- Help -->
+  <div class="modal fade" id="myModalf8" role="dialog" data-bs-backdrop="static">
+    <div class="modal-dialog modal-lg">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          
+          <h4 class="modal-title">Help</h4>
+		    <button type="button" class="btn btn-danger pull-right" data-bs-dismiss="modal">Close</button>
+        </div>
+        <div class="modal-body">
+          
+          <h6 style="text-decoration: underline;" class="copy_header">INFORMATION SEARCH:</h6>
+
+           <p> to help users access information within the website, a “search here” option is been provided. here, the option to type in Kannada is made available. while searching, usage of Unicode font is compulsory. option to search in English is also provided. </p>
+
+          <h6 style="text-decoration: underline;" class="copy_header">INTERNET ACCESSIBILITY</h6> 
+
+            <p>if the internet is slow or unavailable, there may be a modification in website design or some subpages may not open. </p>
+
+          </p><br>
+
+          <div class="scroll-table1  table table-striped table-bordered"><div class="guide-text"><i class="fa fa-long-arrow-right"></i></div><div class="scroll-table"><table id="tablehelp" class="border" border="1"> <caption>Help of Various File formats :</caption> <tbody> <tr> <th>Document Type</th> <th>Download</th> </tr> <tr class="even"> <td>PDF content</td> <td> <img src="https://labour.gov.in/sites/default/files/pdf.png" alt="image"><a href="http://get.adobe.com/reader/" target="_BLANK" title="External site that opens in a new window"> Adobe Acrobat Reader</a> (External website that opens in a new window) </td> </tr> <tr class="odd"> <td>Word files</td> <td><img src="https://labour.gov.in/sites/default/files/Word.png" alt="image">  <a href="http://www.microsoft.com/downloads/en/details.aspx?familyid=3657CE88-7CFA-457A-9AEC-F4F827F20CAC&amp;displaylang=en" target="_BLANK" title="External site that opens in a new window"> Word Viewer (in any version till 2003)</a> - External website that opens in a new window<br> <a href="http://www.microsoft.com/downloads/en/details.aspx?FamilyID=c8378bf4-996c-4369-b347-73edbd03aaf0&amp;displaylang=EN" target="_BLANK" title="External site that opens in a new window">Microsoft Office Compatibility Pack for Word (for 2007 version)</a> - External website that opens in a new window </td> </tr> <tr class="even"> <td>Excel files</td> <td> <img src="https://labour.gov.in/sites/default/files/Excel.png" alt="image">  <a href="http://www.microsoft.com/downloads/en/details.aspx?FamilyId=428D3727-43AB-4F24-90B7-A94784AF71A4&amp;displaylang=en" target="_BLANK" title="External site that opens in a new window"> Excel Viewer 2003 (in any version till 2003)</a> - External website that opens in a new window<br> <a href="http://www.microsoft.com/downloads/en/details.aspx?familyid=941b3470-3ae9-4aee-8f43-c6bb74cd1466&amp;displaylang=en" target="_BLANK" title="External site that opens in a new window">Microsoft Office Compatibility Pack for Excel (for 2007 version)</a> - External website that opens in a new window </td> </tr> <tr class="odd"> <td>PowerPoint presentations</td> <td><img src="https://labour.gov.in/sites/default/files/powerpoint.png" alt="image">  <a href="http://www.microsoft.com/downloads/en/details.aspx?FamilyId=428D5727-43AB-4F24-90B7-A94784AF71A4&amp;displaylang=en" target="_BLANK" title="External site that opens in a new window"> PowerPoint Viewer 2003 (in any version till 2003)</a> - External website that opens in a new window<br> <a href="http://www.microsoft.com/downloads/en/details.aspx?familyid=941b3470-3ae9-4aee-8f43-c6bb74cd1466&amp;displaylang=en" target="_BLANK" title="External site that opens in a new window">Microsoft Office Compatibility Pack for PowerPoint (for 2007 version)</a> - External website that opens in a new window </td> </tr> <tr class="even"> <td>Flash content</td> <td> <img src="https://labour.gov.in/sites/default/files/Flash.png" alt="image"> <a href="http://get.adobe.com/flashplayer/" target="_BLANK" title="External site that opens in a new window">Adobe Flash Player </a>(External website that opens in a new window) </td> </tr> <tr class="odd"><td>Audio Files</td> <td> <img src="https://labour.gov.in/sites/default/files/red.png" alt="image"> <a href="http://windows.microsoft.com/en-US/windows/downloads/windows-media-player" target="_BLANK" title="External site that opens in a new window">Windows Media Player </a>(External website that opens in a new window) </td> </tr> </tbody> </table></div></div>
+
+
+
+        </div>
+      
+      </div>
+      
+    </div>
+  </div>
+
+
+
+
+
+
+
+<!-------------------------------------------------------------------->
+  <!-- Screen Reader Access -->
+  <div class="modal fade" id="myModalf9" role="dialog" data-bs-backdrop="static">
+    <div class="modal-dialog modal-lg">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          
+          <h4 class="modal-title">Screen Reader Access</h4>
+		    <button type="button" class="btn btn-danger pull-right" data-bs-dismiss="modal">Close</button>
+        </div>
+        <div class="modal-body">
+          
+          <div class="nicetext">        
+            <div class="innerpage">
+             <div id="skipCont" class="wrapper">
+       
+             <div class="row">                 
+              <div class="col-md-12 col-sm-9 col-xs-12">
+                <h1 class="heading" tabindex="0"></h1>
+                <div class="region region-content">
+                <div id="block-system-main" class="block block-system">
+
+    
+                <div class="content">
+                 <div class="panel-display panel-1col clearfix">
+                 <div class="panel-panel panel-col">
+                   <div>
+                    <div class="panel-pane pane-views pane-page">
+  
+                     <div class="pane-content">
+                       <div class="view view-page view-id-page view-display-id-block view-dom-id-9f59a9bf8ad69ecc93f01660ca78bb00">
+        
+                       <div class="view-content">
+                        <div class="views-row views-row-1 views-row-odd views-row-first views-row-last">
+      
+                         <div class="views-field views-field-body">        
+                          <div class="field-content">
+                            <p>The website complies with World Wide Web Consortium (W3C) Web Content Accessibility Guidelines (WCAG) 2.0 level AA. This will enable people with visual impairments access the website using assistive technologies, such as screen readers. The information of the website is accessible with different screen readers, such as JAWS, NVDA, SAFA, Supernova and Window-Eyes.</p>
+                            <p>Following table lists the information about different screen readers:</p>
+
+                            <div class="guide-text">
+                              <i class="fa fa-long-arrow-right"></i>
+                            </div>
+
+                            <div class="scroll-table1">  
+                              <table class="srtable table table-striped table-bordered" summary="Screen Reader">
+                                <tbody>
+                                  <tr>
+                                    <th>Sl. No.</th>
+                                    <th>Screen Reader</th>
+                                    <th>Website</th>
+                                    <th>Free/ Commercial</th>
+                                  </tr>
+
+
+                                  <tr>
+                                    <td>1</td>
+                                    <td>Non Visual Desktop Access (NVDA)</td>
+                                    <td><a href="http://www.nvda-project.org/" target="_blank">http://www.nvda-project.org/</a><br> (External website that opens in a new window)</td>
+                                    <td>Free</td>
+                                  </tr>
+
+                                  <tr>
+                                    <td>2</td>
+                                    <td>JAWS</td>
+                                    <td><a href="http://www.freedomscientific.com/products/software/jaws/" target="_blank">http://www.freedomscientific.com</a> <br>(External website that opens in a new window)</td>
+                                    <td>Commercial</td>
+                                  </tr>
+
+                                  <tr>
+                                    <td>3</td>
+                                    <td>Window-Eyes</td>
+                                    <td><a href="http://www.gwmicro.com/Window-Eyes/" target="_blank">http://www.gwmicro.com</a><br> (External website that opens in a new window)</td>
+                                    <td>Commercial</td>
+                                  </tr>
+
+                                  <tr>
+                                    <td>4</td>
+                                    <td>System Access To Go</td>
+                                    <td><a href="http://www.satogo.com/" target="_blank">http://www.satogo.com/</a><br>(External website that opens in a new window)</td>
+                                    <td>Free</td>
+                                  </tr>
+
+                                  <tr>
+                                    <td>5</td>
+                                    <td>WebAnywhere</td>
+                                    <td><a href="http://webinsight.cs.washington.edu/" target="_blank">http://webinsight.cs.washington.edu/</a> <br>(External website that opens in a new window)</td>
+                                    <td>Free</td>
+                                  </tr>
+								  
+								  
+								  
+								    <tr>
+                                    <td>6</td>
+                                    <td>atoall</td>
+                                    <td><a title="This Will Make You Easy For Growth, Use Accessibility Tool" target="_blank" rel="noopener" href="https://atoall.com/all.asp"> <img height="64" width="64" alt="This Will Make You Easy For Growth, Use Accessibility Tool" src="https://atoall.com/all/512-accessibility-square.svg"></a>
+ <br>(External website that opens in a new window)</td>
+                                    <td>Free</td>
+                                  </tr>
+
+                                </tbody>
+                              </table>
+                            </div>
+                          </div>  
+                        </div>  
+                      </div>
+                    </div>
+  
+                </div>  
+               </div>
+  
+              </div>
+              </div>
+              </div>
+             </div>
+             </div>
+             </div>
+             </div>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+
+        </div>
+    
+      </div>
+      
+    </div>
+  </div>
+
+
+
+<script type="text/javascript" src="https://labour.karnataka.gov.in/assets/front/owl/owl.carousel.js"></script>
+<script type="text/javascript" src="https://labour.karnataka.gov.in/assets/front/js/acc_search.js"></script>  
+<script type="text/javascript" src="https://labour.karnataka.gov.in/assets/front/js/custom.js"></script>   
+<script type="text/javascript" src="https://labour.karnataka.gov.in/assets/front/js/aos.js"></script>  
+<script type="text/javascript" src="https://labour.karnataka.gov.in/assets/front/map/main.js"></script> 
+<script type="text/javascript" src="https://labour.karnataka.gov.in/assets/front/rti_datatables/dataTables.jqueryui.min.js"></script> 
+<script type="text/javascript" src="https://labour.karnataka.gov.in/assets/front/rti_datatables/jquery.dataTables.min.js"></script> 
+<script type="text/javascript" src="https://labour.karnataka.gov.in/assets/front/tabswipe/js/swipebundle.js"></script>   
+<script type="text/javascript" src="https://labour.karnataka.gov.in/assets/front/js/custom_fancybox.js"></script>  
+
+<script>
+      
+   $('[data-fancybox="gallery"]').fancybox({
+  buttons: [
+    "slideShow",
+    "thumbs",
+    "zoom",
+    "fullScreen",
+    "share",
+    "close"
+  ],
+  loop: false,
+  protect: true
+});
+</script> 
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const toggle = document.getElementById('toggle');
+    const darkModeAreas = document.querySelectorAll('.dark-mode-area');
+
+    // Define the dark mode CSS for specific classes and elements
+    const darkModeCSS = `
+        .dark-mode-area.dark-mode h1,
+        .dark-mode-area.dark-mode header,
+        .dark-mode-area.dark-mode body,
+        .dark-mode-area.dark-mode div,
+        .dark-mode-area.dark-mode span,
+        .dark-mode-area.dark-mode h6,
+        .dark-mode-area.dark-mode li,
+        .dark-mode-area.dark-mode p,
+        .dark-mode-area.dark-mode .header,
+        .dark-mode-area.dark-mode .navbar-sec,
+        .dark-mode-area.dark-mode button,
+        .dark-mode-area.dark-mode section,
+        .dark-mode-area.dark-mode extramenudesk,
+        .dark-mode-area.dark-mode dropdown-menu,
+        .dark-mode-area.dark-mode dropdown,
+        .dark-mode-area.dark-mode nav-item,
+        .dark-mode-area.dark-mode nav-link,
+        .dark-mode-area.dark-mode .dropdown-menu.show,
+        .dark-mode-area.dark-mode .dropdown-menu a,
+        .dark-mode-area.dark-mode .closebtn,
+        .dark-mode-area.dark-mode .btn,
+        .dark-mode-area.dark-mode td,
+         .dark-mode-area.dark-mode th,
+         .dark-mode-area.dark-mode table,
+            .dark-mode-area.dark-mode .extramenudesk li a,
+         .dark-mode-area.dark-mode thead,
+        .dark-mode-area.dark-mode .subHeaderFontSize,
+            .dark-mode-area.dark-mode .nav-item.dropdown:hover > .dropdown-menu,
+        body.dark-mode-area.dark-mode {
+            background-color: #121212 !important;
+            color: #ffffff  !important;
+            background-image: none !important;
+        }
+        .dark-mode-area.dark-mode button {
+            border-color: #ffffff  !important;
+            background-color: #333333  !important;
+        }
+        .dark-mode-area.dark-mode .background {
+            background-color: #333333  !important;
+        }
+        .dark-mode-area.dark-mode .carousel-indicators {
+            display: none !important;
+        }
+    `;
+
+    // Create a style element
+    const styleElement = document.createElement('style');
+    styleElement.type = 'text/css';
+    styleElement.appendChild(document.createTextNode(darkModeCSS));
+    document.head.appendChild(styleElement);
+
+    // Load saved mode from localStorage
+    if (localStorage.getItem('darkMode') === 'enabled') {
+        darkModeAreas.forEach(area => area.classList.add('dark-mode'));
+        toggle.checked = true;
+    }
+
+    toggle.addEventListener('change', function() {
+        if (this.checked) {
+            darkModeAreas.forEach(area => area.classList.add('dark-mode'));
+            localStorage.setItem('darkMode', 'enabled');
+        } else {
+            darkModeAreas.forEach(area => area.classList.remove('dark-mode'));
+            localStorage.setItem('darkMode', 'disabled');
+        }
+    });
+});
+</script>
+
+     <script>
+        const minFontSize = 16;
+        const maxFontSize = 19;
+        const normalFontSize = 18; // Set this to your normal font size
+
+        const decreaseButton = document.getElementById('fontDecrease');
+        const increaseButton = document.getElementById('fontIncrease');
+        const resetButton = document.getElementById('fontReset');
+        const targetElements = document.querySelectorAll('p, h1, h2, a, li');
+
+        let currentFontSize = parseInt(window.getComputedStyle(targetElements[0]).fontSize, 10);
+
+        function updateFontSize(size) {
+            if (size >= minFontSize && size <= maxFontSize) {
+                targetElements.forEach(el => {
+                    el.style.fontSize = `${size}px`;
+                });
+                currentFontSize = size;
+            }
+        }
+
+        decreaseButton.addEventListener('click', () => {
+            updateFontSize(currentFontSize - 1);
+        });
+
+        increaseButton.addEventListener('click', () => {
+            updateFontSize(currentFontSize + 1);
+        });
+
+        resetButton.addEventListener('click', () => {
+            // Reload the page to reset font sizes to default
+            location.reload();
+        });
+
+$(document).ready(function() {
+
+
+    // Optional: If you want to ensure .hamburger doesn't get the active class
+    $('.hamburger').on('click', function(event) {
+       $(this).removeClass('active');
+    });
+});
+
+    </script>
+	
+	
+</body>
+</html>
+

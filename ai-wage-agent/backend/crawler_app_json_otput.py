@@ -24,7 +24,7 @@ import fitz  # PyMuPDF
 # CONFIG
 # ============================================
 
-PDF_FOLDER = "downloaded_data/pdfs"
+PDF_FOLDER = "data/pdfs"
 OUTPUT_FILE = "labour_data.json"
 
 # ============================================
